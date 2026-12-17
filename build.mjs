@@ -157,7 +157,7 @@ function sidebarHtml() {
   <section class="side-section">
     <div class="section-head"><h2>Episode Terbaru</h2></div>
     <ul class="latest-list">
-      ${latest.map((a) => `<li><a href="${epUrl(a, latestEp(a))}"><img src="${esc(a.posterUrl)}" alt="" loading="lazy" width="45" height="63"><span><strong>${esc(a.title)}</strong><small>Episode ${latestEp(a)} · ${esc(channelShort(a))}${latestDate(a) ? ` · ${esc(latestDate(a))}` : ''}</small></span></a></li>`).join('')}
+      ${latest.map((a) => `<li><a href="${epUrl(a, latestEp(a))}"><img src="${esc(a.posterUrl)}" alt="" loading="lazy" width="45" height="63"><span><strong title="${esc(a.title)}">${esc(a.title)}</strong><small>Episode ${latestEp(a)} · ${esc(channelShort(a))}${latestDate(a) ? ` · ${esc(latestDate(a))}` : ''}</small></span></a></li>`).join('')}
     </ul>
   </section>`;
 }
@@ -174,7 +174,7 @@ function landscapeCard(a, badgeMode = 'episode') {
     <span class="pill pill-red pill-tl">${leftBadge}</span>
     <span class="pill pill-dark pill-tr">${esc(channelShort(a))}</span>
   </a>
-  <h3 class="lcard-title"><a href="${detailUrl(a)}">${esc(a.title)}</a></h3>
+  <h3 class="lcard-title"><a href="${detailUrl(a)}" title="${esc(a.title)}">${esc(a.title)}</a></h3>
 </article>`;
 }
 
@@ -187,7 +187,7 @@ function portraitCard(a) {
     <span class="pill pill-dark pill-tr">${isMovie(a) ? 'Movie' : `Ep ${epCount(a)} / ${a.totalEpisodes ?? '?'}`}</span>
   </a>
   <div class="pcard-pills"><span>${esc(a.type)}</span><span>${esc(channelShort(a))}</span><span>${a.status === 'Completed' ? 'Selesai' : 'Ongoing'}</span></div>
-  <h3 class="pcard-title"><a href="${detailUrl(a)}">${esc(a.title)}</a></h3>
+  <h3 class="pcard-title"><a href="${detailUrl(a)}" title="${esc(a.title)}">${esc(a.title)}</a></h3>
 </article>`;
 }
 
@@ -231,7 +231,7 @@ const add = (path, html) => pages.set(path, html);
       <div class="hero-shade"></div>
       <div class="hero-copy">
         <div class="hero-tags">${(a.genres || []).slice(0, 3).map((g) => `<a href="/genre/${slugify(g)}/">${esc(g)}</a>`).join('')}</div>
-        <h2>${esc(a.title)}</h2>
+        <h2 title="${esc(a.title)}">${esc(a.title)}</h2>
         <p>${esc(a.synopsis)}</p>
         <div class="hero-cta"><a class="btn btn-red" href="${detailUrl(a)}">Lihat Lebih Lanjut</a><a class="btn btn-red btn-chevron" href="${epUrl(a, latestEp(a))}" aria-label="Tonton episode terbaru ${esc(a.title)}">${icon('chevron-right')}</a></div>
       </div>

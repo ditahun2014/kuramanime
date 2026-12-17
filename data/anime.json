@@ -1,7 +1,7 @@
 {
   "_catatan": "Data katalog kuramanime (proyek terpisah dari animeku). Edit file ini untuk menambah/mengubah anime, lalu jalankan `npm run build`. Judul (title), poster (posterUrl), dan rating disinkronkan dari MyAnimeList lewat `npm run sync:mal` (Jikan API; pencarian memakai field malQuery). titleId/titleEnglish/altTitle adalah judul alternatif agar tetap bisa dicari. youtubeId adalah ID video episode dari kanal YouTube resmi Muse Indonesia / Ani-One Indonesia (bagian setelah watch?v=). Field quality opsional untuk badge kualitas kartu (default \"HD\"). Section Film Layar Lebar otomatis terisi bila ada anime dengan type \"Movie\"/\"Film\". Field playlistId/playlistUrl adalah provenans playlist resmi YouTube; episodeRange membatasi nomor episode dari playlist multi-season. Perbarui episode dengan `npm run sync:youtube`.",
   "site": {
-    "baseUrl": "https://example.com",
+    "baseUrl": "https://kuramanime.pages.dev",
     "description": "Katalog anime subtitle Indonesia dengan episode yang diputar langsung dari kanal YouTube resmi Muse Indonesia dan Ani-One Indonesia.",
     "disclaimer": "Situs ini adalah proyek katalog pribadi dan tidak berafiliasi dengan Kuramanime asli maupun pihak mana pun. Semua episode diputar melalui embed resmi YouTube dari kanal Muse Indonesia / Ani-One Indonesia; kami tidak menyimpan atau mengunggah ulang berkas video apa pun.",
     "email": "halo@example.com",

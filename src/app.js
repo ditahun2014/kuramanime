@@ -38,7 +38,33 @@
   // Indeks pencarian (dimuat sekali, dipakai overlay + halaman cari)
   let indexPromise = null;
   const loadIndex = () => (indexPromise ??= fetch('/search-index.json').then((r) => r.json()).catch(() => []));
-  const matches = (item, q) => norm([item.title, ...(item.aliases || [])].join(' ')).includes(norm(q));
+  const escHtml = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // Ranking pencarian, prioritas judul yang tampil: judul yang DIAWALI query
+  // paling atas, lalu kata di tengah judul yang diawali query, judul yang
+  // mengandung query, baru alias (Inggris/Indonesia) yang diawali/mengandung
+  // query. Di dalam satu tingkat urut abjad judul biar bisa ditebak.
+  const searchRank = (item, q) => {
+    const title = norm(item.title);
+    const aliases = (item.aliases || []).map(norm);
+    if (title.startsWith(q)) return 0;
+    if (title.split(/[^a-z0-9]+/).some((w) => w.startsWith(q))) return 1;
+    if (title.includes(q)) return 2;
+    if (aliases.some((a) => a.startsWith(q))) return 3;
+    if (aliases.some((a) => a.includes(q))) return 4;
+    const words = q.split(/\s+/);
+    if (words.length > 1 && words.every((w) => title.includes(w))) return 2;
+    if (words.length > 1 && words.every((w) => aliases.join(' ').includes(w))) return 4;
+    return -1;
+  };
+  const searchItems = (items, rawQuery) => {
+    const q = norm(rawQuery).trim();
+    if (!q) return items;
+    return items
+      .map((item) => ({ item, rank: searchRank(item, q) }))
+      .filter((x) => x.rank >= 0)
+      .sort((a, b) => a.rank - b.rank || a.item.title.localeCompare(b.item.title))
+      .map((x) => x.item);
+  };
 
   // Overlay pencarian full-screen + live search
   const overlay = $('[data-search-overlay]');
@@ -75,9 +101,9 @@
     debounce = setTimeout(async () => {
       const q = overlayInput.value.trim();
       if (!q) { overlayResults.innerHTML = ''; return; }
-      const items = (await loadIndex()).filter((i) => matches(i, q)).slice(0, 8);
+      const items = searchItems(await loadIndex(), q).slice(0, 8);
       overlayResults.innerHTML = items.length
-        ? items.map((i) => `<a class="search-hit" href="${i.url}"><img src="${i.poster}" alt="" loading="lazy" width="45" height="63"><span><strong>${i.title}</strong><small>${i.year} · ${i.type} · ${icon('star')} ${i.rating?.toFixed(2) ?? '?'} · ${i.channel}</small></span></a>`).join('')
+        ? items.map((i) => `<a class="search-hit" href="${i.url}"><img src="${i.poster}" alt="" loading="lazy" width="45" height="63"><span><strong title="${escHtml(i.title)}">${escHtml(i.title)}</strong><small>${i.year} · ${i.type} · ${icon('star')} ${i.rating?.toFixed(2) ?? '?'} · ${i.channel}</small></span></a>`).join('')
         : '<p class="search-empty">Tidak ditemukan. Coba judul romaji, Inggris, atau Indonesia-nya.</p>';
     }, 140);
   });
@@ -178,15 +204,15 @@
     const input = $('[data-search-page-input]');
     if (input) input.value = q;
     loadIndex().then((items) => {
-      const found = q ? items.filter((i) => matches(i, q)) : items;
+      const found = q ? searchItems(items, q) : items;
       $('[data-search-page-count]').textContent = q
         ? `${found.length} hasil untuk “${q}”` : `${found.length} judul di katalog`;
       $('[data-search-page-empty]').hidden = found.length !== 0;
       searchGrid.innerHTML = found.map((i) => `<article class="pcard">
-        <a class="pcard-media" href="${i.url}"><img src="${i.poster}" alt="Poster ${i.title}" loading="lazy" width="300" height="420">
+        <a class="pcard-media" href="${i.url}"><img src="${i.poster}" alt="Poster ${escHtml(i.title)}" loading="lazy" width="300" height="420">
         <span class="pill pill-red pill-tl">${icon('star')} ${i.rating?.toFixed(2) ?? '?'}</span></a>
         <div class="pcard-pills"><span>${i.type}</span><span>${(i.channel || '').replace(' Indonesia', '')}</span><span>${i.status === 'Completed' ? 'Selesai' : 'Ongoing'}</span></div>
-        <h3 class="pcard-title"><a href="${i.url}">${i.title}</a></h3></article>`).join('');
+        <h3 class="pcard-title"><a href="${i.url}" title="${escHtml(i.title)}">${escHtml(i.title)}</a></h3></article>`).join('');
     });
   }
 })();
