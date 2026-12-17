@@ -7,6 +7,13 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
+  // Duplikat kecil helper icon() dari build.mjs untuk render dinamis
+  // (SVG inline orisinal, stroke konsisten; bintang filled, ukuran via CSS).
+  const ICON_PATHS = {
+    star: '<path fill="currentColor" stroke="none" d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.9l-5.4 2.8 1.1-6.1L3.2 9.4l6.1-.8z"/>',
+  };
+  const icon = (name) => `<svg class="icon icon-${name}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]}</svg>`;
+
   // Menu mobile
   const toggle = $('.nav-toggle');
   const nav = $('#main-nav');
@@ -70,7 +77,7 @@
       if (!q) { overlayResults.innerHTML = ''; return; }
       const items = (await loadIndex()).filter((i) => matches(i, q)).slice(0, 8);
       overlayResults.innerHTML = items.length
-        ? items.map((i) => `<a class="search-hit" href="${i.url}"><img src="${i.poster}" alt="" loading="lazy"><span><strong>${i.title}</strong><small>${i.year} · ${i.type} · ★ ${i.rating?.toFixed(2) ?? '?'} · ${i.channel}</small></span></a>`).join('')
+        ? items.map((i) => `<a class="search-hit" href="${i.url}"><img src="${i.poster}" alt="" loading="lazy" width="45" height="63"><span><strong>${i.title}</strong><small>${i.year} · ${i.type} · ${icon('star')} ${i.rating?.toFixed(2) ?? '?'} · ${i.channel}</small></span></a>`).join('')
         : '<p class="search-empty">Tidak ditemukan. Coba judul romaji, Inggris, atau Indonesia-nya.</p>';
     }, 140);
   });
@@ -176,8 +183,8 @@
         ? `${found.length} hasil untuk “${q}”` : `${found.length} judul di katalog`;
       $('[data-search-page-empty]').hidden = found.length !== 0;
       searchGrid.innerHTML = found.map((i) => `<article class="pcard">
-        <a class="pcard-media" href="${i.url}"><img src="${i.poster}" alt="Poster ${i.title}" loading="lazy" width="300" height="450">
-        <span class="pill pill-red pill-tl">★ ${i.rating?.toFixed(2) ?? '?'}</span></a>
+        <a class="pcard-media" href="${i.url}"><img src="${i.poster}" alt="Poster ${i.title}" loading="lazy" width="300" height="420">
+        <span class="pill pill-red pill-tl">${icon('star')} ${i.rating?.toFixed(2) ?? '?'}</span></a>
         <div class="pcard-pills"><span>${i.type}</span><span>${(i.channel || '').replace(' Indonesia', '')}</span><span>${i.status === 'Completed' ? 'Selesai' : 'Ongoing'}</span></div>
         <h3 class="pcard-title"><a href="${i.url}">${i.title}</a></h3></article>`).join('');
     });

@@ -107,3 +107,31 @@ Edit `data/anime.json`, tambahkan objek ke array `anime`, lalu
 - Setelah menambah judul, jalankan `npm run sync:mal` untuk menarik judul
   default, poster, dan skor terbaru dari MyAnimeList (memakai `malId` bila
   ada, selain itu mencari lewat `malQuery`), lalu `npm run build` lagi.
+
+## Memperbarui katalog & episode dari YouTube
+
+Setiap anime punya field `playlistId` / `playlistUrl` (playlist resmi kanal
+Muse Indonesia / Ani-One Indonesia) dan, untuk playlist multi-season,
+`episodeRange: [min, max]` agar episode musim lain tidak ikut masuk.
+
+```bash
+npm run sync:youtube          # semua judul ber-playlistId
+node scripts/sync-youtube.mjs <slug>   # satu judul saja
+npm run sync:mal              # judul/poster/skor MyAnimeList (Jikan, fallback halaman MAL)
+npm run build
+```
+
+`sync:youtube` butuh `yt-dlp` (metadata publik playlist saja, tidak mengunduh
+video): pakai env `YT_DLP`, atau `hidden/.venv/bin/yt-dlp`, atau `yt-dlp` di
+PATH. Script hanya **menambah** episode baru yang channel-nya cocok kanal
+resmi, nomornya bisa diparse, dan belum ada di data; episode lama tidak
+dihapus/ditimpa. Judul tanpa playlist resmi terdaftar (`playlistId: null`)
+dilewati — episode-nya perlu ditambah manual ke `data/anime.json` setelah
+memverifikasi video benar dari kanal resmi (mis. lewat oEmbed YouTube).
+
+Catatan katalog per 2026-12-16: 55 judul (27 Muse, 28 Ani-One), 884 episode,
+termasuk 3 film Crayon Shin-chan. Beberapa playlist resmi tidak lengkap
+(episode private/upcoming/belum diunggah) dan sebagian video lama Muse
+embed-nya dimatikan — halaman episodenya menampilkan tombol "Tonton di
+YouTube". Folder `hidden/` berisi backup data awal, venv yt-dlp, dan file
+kerja sinkronisasi; folder ini di-gitignore dan tidak ikut terpublikasi.

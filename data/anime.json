@@ -1,5 +1,13 @@
 {
-  "_catatan": "Data katalog kuramanime (proyek terpisah dari animeku). Edit file ini untuk menambah/mengubah anime, lalu jalankan `npm run build`. Judul (title), poster (posterUrl), dan rating disinkronkan dari MyAnimeList lewat `npm run sync:mal` (Jikan API; pencarian memakai field malQuery). titleId/titleEnglish/altTitle adalah judul alternatif agar tetap bisa dicari. youtubeId adalah ID video episode dari kanal YouTube resmi Muse Indonesia / Ani-One Indonesia (bagian setelah watch?v=). Field quality opsional untuk badge kualitas kartu (default \"HD\"). Section Film Layar Lebar otomatis terisi bila ada anime dengan type \"Movie\"/\"Film\".",
+  "_catatan": "Data katalog kuramanime (proyek terpisah dari animeku). Edit file ini untuk menambah/mengubah anime, lalu jalankan `npm run build`. Judul (title), poster (posterUrl), dan rating disinkronkan dari MyAnimeList lewat `npm run sync:mal` (Jikan API; pencarian memakai field malQuery). titleId/titleEnglish/altTitle adalah judul alternatif agar tetap bisa dicari. youtubeId adalah ID video episode dari kanal YouTube resmi Muse Indonesia / Ani-One Indonesia (bagian setelah watch?v=). Field quality opsional untuk badge kualitas kartu (default \"HD\"). Section Film Layar Lebar otomatis terisi bila ada anime dengan type \"Movie\"/\"Film\". Field playlistId/playlistUrl adalah provenans playlist resmi YouTube; episodeRange membatasi nomor episode dari playlist multi-season. Perbarui episode dengan `npm run sync:youtube`.",
+  "site": {
+    "baseUrl": "https://example.com",
+    "description": "Katalog anime subtitle Indonesia dengan episode yang diputar langsung dari kanal YouTube resmi Muse Indonesia dan Ani-One Indonesia.",
+    "disclaimer": "Situs ini adalah proyek katalog pribadi dan tidak berafiliasi dengan Kuramanime asli maupun pihak mana pun. Semua episode diputar melalui embed resmi YouTube dari kanal Muse Indonesia / Ani-One Indonesia; kami tidak menyimpan atau mengunggah ulang berkas video apa pun.",
+    "email": "halo@example.com",
+    "name": "Kuramanime",
+    "tagline": "Portal Streaming Anime Subtitle Indonesia"
+  },
   "anime": [
     {
       "altTitle": "Firefly Wedding",
@@ -7,10 +15,52 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-11",
           "number": 1,
           "title": "Episode 01",
-          "youtubeId": "_2yNEf96QJM"
+          "youtubeId": "KU1QRn49_iU",
+          "date": "2026-12-11"
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "XwoKwTY5yDM",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "_xTCdeegEgw",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "VFa53oC-1EY",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "XzL3LGkh6w0",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "xZlm6QeVFSg",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "sGJjbEB8vTg",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "riqu1xvpJx0",
+          "date": "2026-12-11"
         }
       ],
       "genres": [
@@ -38,7 +88,9 @@
       "titleJapanese": "ホタルの嫁入り",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": "PLN_sKSQRGvFY",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLN_sKSQRGvFY"
     },
     {
       "altTitle": "Ansatsu Kyoushitsu",
@@ -46,10 +98,136 @@
       "duration": "23 menit",
       "episodes": [
         {
-          "date": "2026-11-20",
           "number": 1,
           "title": "Episode 01",
-          "youtubeId": "42GyotXkwxY"
+          "youtubeId": "42GyotXkwxY",
+          "date": "2026-11-20"
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "XaR0YZsFlS4",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "o9hI4Xokm8o",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "WYAPPHXMEoA",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "_ag8SMr7tpQ",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "nF5kyaDLN08",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "LthdSQ8uqJw",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "w13lSycHztM",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "tjOctQhi43o",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "ZhFNWKdg5nE",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "7pI34KXNKnk",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "At1aE4CaR7c",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "nHYc_uiPRTo",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "ETrjhHh4wNE",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "qo630otnCMU",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "ZI0JKW3ONjQ",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "VPet4N-k6wU",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "Rnei9vETMNw",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "gzh7lxram1o",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "4ikiSWRn7N0",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "ZbsJd7SJR8I",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "xK9I2xJQyyE",
+          "date": null
         }
       ],
       "genres": [
@@ -77,7 +255,13 @@
       "titleJapanese": "暗殺教室",
       "totalEpisodes": 22,
       "type": "TV",
-      "year": 2015
+      "year": 2015,
+      "playlistId": "PLPanbgyToztbc_aK0sdHOzXKcH3wuDq1Z",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztbc_aK0sdHOzXKcH3wuDq1Z",
+      "episodeRange": [
+        1,
+        22
+      ]
     },
     {
       "altTitle": "Sekai Saikyou no Kouei",
@@ -85,10 +269,76 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-11-18",
           "number": 1,
           "title": "Episode 01",
-          "youtubeId": "2C4i30dG_rY"
+          "youtubeId": "2C4i30dG_rY",
+          "date": "2026-11-18"
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "gX-YMesjVRk",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "-De2EQs12A4",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "uRab1Q3SoAI",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "SeE85ZWKqbc",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "eVSA1tiqh68",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "b7Vd84DAHSo",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "cPyKSgUErgE",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "vg3wkXiC9Io",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "ksWpC_4nVqw",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "UhnjduZguUs",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "NGWSuTIHu0M",
+          "date": "2026-09-20"
         }
       ],
       "genres": [
@@ -117,7 +367,9 @@
       "titleJapanese": "世界最強の後衛 ～迷宮国の新人探索者～",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2024
+      "year": 2024,
+      "playlistId": "PLPanbgyToztb6BNmBqQssmVMlCCoQypVT",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztb6BNmBqQssmVMlCCoQypVT"
     },
     {
       "altTitle": "Black Torch",
@@ -125,10 +377,76 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-11-15",
           "number": 1,
           "title": "Episode 01",
-          "youtubeId": "3VyQecb0KUg"
+          "youtubeId": "3VyQecb0KUg",
+          "date": "2026-11-15"
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "_2oHWno_dhw",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "CHVKo0esOsQ",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "VaTMpkvInIY",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "VDyQW6xDQe4",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "9SGF9RA-8Ks",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "LhpfPHDNYw0",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "VBHZjbLFu1Q",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "zpt1OcMglHw",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "P1sXtkB2338",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "HgeSM48QCmM",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "1g-uJNhqRjo",
+          "date": "2026-09-19"
         }
       ],
       "genres": [
@@ -156,7 +474,9 @@
       "titleJapanese": "BLACK TORCH",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": "PLWvtFeKDr_i8",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLWvtFeKDr_i8"
     },
     {
       "altTitle": "One Punch Man",
@@ -164,10 +484,88 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-11-10",
           "number": 1,
           "title": "Episode 01",
-          "youtubeId": "0gzK6Zs1zvA"
+          "youtubeId": "6C31Vpck0vM",
+          "date": "2026-11-10",
+          "embeddable": false
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "I_rODyobXKI",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "X9JieyPjYHI",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "F9pBjWy0zpQ",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "MA3P5I-pDBs",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "QWasQ64B9ko",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "TjgFOxqaqJc",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "SJXJnKIl4ws",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "Iv6dB562luo",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "t81ghv9Qt-4",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "bs3r2bhRZGs",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "9niw5XHrtIc",
+          "date": "2022-04-04",
+          "embeddable": false
         }
       ],
       "genres": [
@@ -195,7 +593,13 @@
       "titleJapanese": "ワンパンマン",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2015
+      "year": 2015,
+      "playlistId": "PLPanbgyToztaXLViGiE8Tzu_h5GWrlV04",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztaXLViGiE8Tzu_h5GWrlV04",
+      "episodeRange": [
+        1,
+        12
+      ]
     },
     {
       "altTitle": "Kemono Jihen",
@@ -203,10 +607,88 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-11-08",
           "number": 1,
           "title": "Episode 01",
-          "youtubeId": "bu634LsPyt8"
+          "youtubeId": "bu634LsPyt8",
+          "date": "2026-11-08",
+          "embeddable": false
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "146-s7qqh18",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "5cFUr8Qs53I",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "QQZ3qN6jMl0",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "BccIBMa71OQ",
+          "date": null,
+          "embeddable": true
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "mg71DrezA_g",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "EfwqoK8GvUg",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "CTAP2IlsQr4",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "i03_Whw5aDo",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "YKUrMNU6x0c",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "BZiFi36rDKM",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "ibPOvxZwJlk",
+          "date": "2021-03-28",
+          "embeddable": true
         }
       ],
       "genres": [
@@ -235,7 +717,13 @@
       "titleJapanese": "怪物事変",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2021
+      "year": 2021,
+      "playlistId": "PLPanbgyToztZ6g5VT12h_VoI39XsSc60W",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZ6g5VT12h_VoI39XsSc60W",
+      "episodeRange": [
+        1,
+        12
+      ]
     },
     {
       "altTitle": "Tokyo Revengers",
@@ -243,10 +731,148 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-12",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "Ixx143EFpSI",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "ihG6P6TiBgA",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "uW8sFLbRGRE",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "Lb5a7-1J6Fg",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "WwtyEtfeKd8",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "5w0yb_NaJ60",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "7FAz26LyZB8",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "NCw5Sw2ljEU",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "JWNg5PAayzc",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "UfRrGh3JidI",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "VR_BcM7cOSA",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "pypwkC9peH0",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "BYqPe9uD0Go",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "kquEEwVqpjo",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "dFqNGNJVphs",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "loGP7kB1DTs",
+          "date": null
+        },
+        {
           "number": 17,
           "title": "Episode 17",
-          "youtubeId": "YeZ4H5hUgPw"
+          "youtubeId": "mhnnHIYLdwI",
+          "date": "2026-12-12"
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "uumCIlckBqQ",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "kW8UHHRRz60",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "Kapeb5k2rOU",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "jNhP1qxr_kI",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "_m8EKdrYu08",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "GFcdFzdwlB0",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "lpqob2D9_wY",
+          "date": "2022-12-08"
         }
       ],
       "genres": [
@@ -262,12 +888,12 @@
       "malUrl": "https://myanimelist.net/anime/42249/Tokyo_Revengers",
       "posterUrl": "https://cdn.myanimelist.net/images/anime/1839/122012l.jpg",
       "rating": 7.8,
-      "scheduleDay": "Sabtu",
-      "scheduleTime": "21:00",
+      "scheduleDay": null,
+      "scheduleTime": null,
       "season": "Spring",
       "slug": "tokyo-revengers",
       "source": "Manga",
-      "status": "Ongoing",
+      "status": "Completed",
       "studio": "Liden Films",
       "synopsis": "Takemichi yang hidupnya gagal total tiba-tiba kembali ke masa SMP, tepat sebelum geng Tokyo Manji mengubah hidup orang-orang terdekatnya. Dengan ingatan masa depan, ia bertekad mengubah takdir dan menyelamatkan mantan pacarnya. Setiap lompatan waktu membawa konsekuensi yang tidak terduga.",
       "title": "Tokyo Revengers",
@@ -275,7 +901,9 @@
       "titleJapanese": "東京リベンジャーズ",
       "totalEpisodes": 24,
       "type": "TV",
-      "year": 2021
+      "year": 2021,
+      "playlistId": "PLPanbgyToztaC5f7khMTcp8jB4FNt5Es8",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztaC5f7khMTcp8jB4FNt5Es8"
     },
     {
       "altTitle": "Doraemon",
@@ -283,10 +911,64 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-13",
+          "number": 173,
+          "title": "Episode 173",
+          "youtubeId": "zGafAK1y6Xs",
+          "date": null
+        },
+        {
+          "number": 174,
+          "title": "Episode 174",
+          "youtubeId": "10bayTEJ-bU",
+          "date": null
+        },
+        {
+          "number": 175,
+          "title": "Episode 175",
+          "youtubeId": "tDJILVglAfA",
+          "date": null
+        },
+        {
+          "number": 176,
+          "title": "Episode 176",
+          "youtubeId": "jOm9zo7cRQA",
+          "date": null
+        },
+        {
+          "number": 177,
+          "title": "Episode 177",
+          "youtubeId": "l4tVB6vc7nc",
+          "date": null
+        },
+        {
+          "number": 178,
+          "title": "Episode 178",
+          "youtubeId": "729EXtE4fyQ",
+          "date": null
+        },
+        {
+          "number": 179,
+          "title": "Episode 179",
+          "youtubeId": "FBecbeznq10",
+          "date": null
+        },
+        {
           "number": 180,
           "title": "Episode 180",
-          "youtubeId": "ChFLNcMYf6s"
+          "youtubeId": "ChFLNcMYf6s",
+          "date": "2026-12-13"
+        },
+        {
+          "number": 390,
+          "title": "Episode 390",
+          "youtubeId": "iw9OHlAPtqA",
+          "date": null
+        },
+        {
+          "number": 411,
+          "title": "Episode 411",
+          "youtubeId": "VXbArpWrDtw",
+          "date": "2026-11-02"
         }
       ],
       "genres": [
@@ -315,7 +997,9 @@
       "titleJapanese": "ドラえもん (2005)",
       "totalEpisodes": null,
       "type": "TV",
-      "year": 2005
+      "year": 2005,
+      "playlistId": "PLNa7zQqHz9Uc",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLNa7zQqHz9Uc"
     },
     {
       "altTitle": "Gensou Suikoden",
@@ -323,10 +1007,70 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-14",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "KKbPG2AWgOY",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "D7Hj4RTPaEM",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "wRFiUlgRJLw",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "UHjs5c0Kjis",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "SzbqGmCA5Q4",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "MEWvI8knqqI",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "4JZylf9kIy4",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "JNJIValDzbU",
+          "date": null
+        },
+        {
           "number": 9,
-          "title": "Episode 9",
-          "youtubeId": "bcEFf93jXGQ"
+          "title": "Episode 09",
+          "youtubeId": "bcEFf93jXGQ",
+          "date": "2026-12-14"
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "fN8LvA5zzUQ",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "vWWIgaTl00o",
+          "date": "2026-12-15"
         }
       ],
       "genres": [
@@ -354,7 +1098,9 @@
       "titleJapanese": "幻想水滸伝",
       "totalEpisodes": 23,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": "PLM32PIc_cC80",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLM32PIc_cC80"
     },
     {
       "altTitle": "Tensei Kizoku Kantei Skill de Nariagaru Season 3",
@@ -362,10 +1108,76 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-15",
+          "number": 25,
+          "title": "Episode 25",
+          "youtubeId": "_X5eh-Z8B8I",
+          "date": null
+        },
+        {
+          "number": 26,
+          "title": "Episode 26",
+          "youtubeId": "sGAQN6kp9TE",
+          "date": null
+        },
+        {
+          "number": 27,
+          "title": "Episode 27",
+          "youtubeId": "zsH70bzzB_c",
+          "date": null
+        },
+        {
+          "number": 28,
+          "title": "Episode 28",
+          "youtubeId": "s1goherZSnw",
+          "date": null
+        },
+        {
+          "number": 29,
+          "title": "Episode 29",
+          "youtubeId": "KC_hld6GMa0",
+          "date": null
+        },
+        {
+          "number": 30,
+          "title": "Episode 30",
+          "youtubeId": "Tth2pftf768",
+          "date": null
+        },
+        {
+          "number": 31,
+          "title": "Episode 31",
+          "youtubeId": "O_mQm99a2Iw",
+          "date": null
+        },
+        {
+          "number": 32,
+          "title": "Episode 32",
+          "youtubeId": "_-Wxh1tBIlY",
+          "date": null
+        },
+        {
+          "number": 33,
+          "title": "Episode 33",
+          "youtubeId": "vx-i0VOBJ6Y",
+          "date": null
+        },
+        {
+          "number": 34,
+          "title": "Episode 34",
+          "youtubeId": "XZ2DHKI177A",
+          "date": null
+        },
+        {
           "number": 35,
           "title": "Episode 35",
-          "youtubeId": "Yw7984uNxqQ"
+          "youtubeId": "Yw7984uNxqQ",
+          "date": "2026-12-15"
+        },
+        {
+          "number": 36,
+          "title": "Episode 36",
+          "youtubeId": "sDFcwP-Z-RM",
+          "date": "2026-12-13"
         }
       ],
       "genres": [
@@ -380,12 +1192,12 @@
       "malUrl": "https://myanimelist.net/anime/60601/Tensei_Kizoku_Kantei_Skill_de_Nariagaru_3rd_Season",
       "posterUrl": "https://cdn.myanimelist.net/images/anime/1533/159859l.jpg",
       "rating": 7.38,
-      "scheduleDay": "Selasa",
-      "scheduleTime": "23:00",
+      "scheduleDay": null,
+      "scheduleTime": null,
       "season": "Fall",
       "slug": "reinkarnasi-menjadi-aristokrat-musim-3",
       "source": "Light Novel",
-      "status": "Ongoing",
+      "status": "Completed",
       "studio": "compTown",
       "synopsis": "Ars Louvent terlahir kembali sebagai bangsawan kecil dengan kemampuan menilai bakat seseorang hanya dengan melihatnya. Ia merekrut orang-orang berbakat yang terabaikan dan membangun wilayahnya jadi kekuatan yang diperhitungkan. Di musim ketiga, perebutan kekuasaan kekaisaran makin memanas dan Ars harus memilih langkah dengan cermat.",
       "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
@@ -394,7 +1206,9 @@
       "titleJapanese": "転生貴族、鑑定スキルで成り上がる 第3期",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": null,
+      "playlistUrl": null
     },
     {
       "altTitle": "Tensei Goblin dakedo Shitsumon Aru?",
@@ -402,10 +1216,70 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-10",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "zEHRBST7XvQ",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "4_5mMiOIjlc",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "D4qfVJSVluI",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "xK9wWV4yDZ4",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "hgqLh1XTZxA",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "eLnBxjZHS3o",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "Tj1lCzCMUMo",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "v51V_FLdjdc",
+          "date": null
+        },
+        {
           "number": 9,
-          "title": "Episode 9",
-          "youtubeId": "iR-49APN7gg"
+          "title": "Episode 09",
+          "youtubeId": "iR-49APN7gg",
+          "date": "2026-12-10"
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "qvg9dyD0S1Y",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "83c3uKcBDzg",
+          "date": "2026-12-14"
         }
       ],
       "genres": [
@@ -434,7 +1308,9 @@
       "titleJapanese": "転生ゴブリンだけど質問ある？",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": null,
+      "playlistUrl": null
     },
     {
       "altTitle": "Haikyuu!! To the Top",
@@ -442,10 +1318,154 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-11-25",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "99LJV-KyfM4",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "l_spj1HZpQw",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "oQPzpMboG8w",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "1vhjrHEjysU",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "l-nJhzw2zGk",
+          "date": null
+        },
+        {
           "number": 6,
-          "title": "Episode 6",
-          "youtubeId": "cGRhgM6Oz4k"
+          "title": "Episode 06",
+          "youtubeId": "cGRhgM6Oz4k",
+          "date": "2026-11-25"
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "97lgOz_GU0c",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "FZm_CGazQNs",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "GyhWwi8l3A0",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "s-hxxFld42k",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "DMOv_0Qehco",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "yeGNtaZfjeE",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "eTvLh2Ya5dg",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "Xn9Hl1weYrA",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "6SMRub7IfE8",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "ccB9Y83MdTo",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "9ds4PuYiiKw",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "BxK-AUAHiZM",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "LDwNmuJbQDo",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "dQWred-4o4Q",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "QOr9_aqVScI",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "vccK5EYoGnY",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "sAcPQdy83kI",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "Ifzjg8BUKnc",
+          "date": null
+        },
+        {
+          "number": 25,
+          "title": "Episode 25",
+          "youtubeId": "D5VGASMd3Vs",
+          "date": "2026-11-27"
         }
       ],
       "genres": [
@@ -474,7 +1494,9 @@
       "titleJapanese": "ハイキュー!! TO THE TOP",
       "totalEpisodes": 25,
       "type": "TV",
-      "year": 2020
+      "year": 2020,
+      "playlistId": "PLEHiHtsaULg4",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLEHiHtsaULg4"
     },
     {
       "altTitle": "Kidou Senshi Gundam 00",
@@ -482,10 +1504,154 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-08",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "O_vPXMlfguc",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "AaP6tFZR0mI",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "tqtNlmzwC5c",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "v94k5ROdyNc",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "cQrLIX06M7Y",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "rXPvSBdh6IY",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "7b7cgZ5N1vo",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "zNfMQWxPtfE",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "JSLwWW3-Evc",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "-hRIz-n3uHw",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "PU3viSsUk2Y",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "UfRovYjC02E",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "tWD3PxTBd6g",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "tmWZCmEmIAw",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "JpqJVGkSnUE",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "yIhK72p5myo",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "uYuAwdC7jTQ",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "TF5j4k1ljLQ",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "GZJxRbEaHX0",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "plmszmYbB_c",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "2zSBEVOjgy4",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "YQ1pnBAMo5o",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "VEbet3ryCrQ",
+          "date": null
+        },
+        {
           "number": 24,
           "title": "Episode 24",
-          "youtubeId": "M9ZGr6Iw9W8"
+          "youtubeId": "M9ZGr6Iw9W8",
+          "date": "2026-12-08"
+        },
+        {
+          "number": 25,
+          "title": "Episode 25",
+          "youtubeId": "c8VQZgXhz9U",
+          "date": "2026-12-09"
         }
       ],
       "genres": [
@@ -515,7 +1681,13 @@
       "titleJapanese": "機動戦士ガンダム00",
       "totalEpisodes": 25,
       "type": "TV",
-      "year": 2007
+      "year": 2007,
+      "playlistId": "PLDHeNIjQwazE",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLDHeNIjQwazE",
+      "episodeRange": [
+        1,
+        25
+      ]
     },
     {
       "altTitle": "Bleach: Sennen Kessen-hen - Kashin-tan",
@@ -523,10 +1695,64 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-14",
           "number": 41,
           "title": "Episode 41",
-          "youtubeId": "AM_6u4HRgC4"
+          "youtubeId": "AM_6u4HRgC4",
+          "date": "2026-12-14"
+        },
+        {
+          "number": 42,
+          "title": "Episode 42",
+          "youtubeId": "6B5bLqKH2yA",
+          "date": null
+        },
+        {
+          "number": 43,
+          "title": "Episode 43",
+          "youtubeId": "MVC6fMQbqz8",
+          "date": null
+        },
+        {
+          "number": 44,
+          "title": "Episode 44",
+          "youtubeId": "y9K0KwgS8mY",
+          "date": null
+        },
+        {
+          "number": 45,
+          "title": "Episode 45",
+          "youtubeId": "pxyyXzmnUWI",
+          "date": null
+        },
+        {
+          "number": 46,
+          "title": "Episode 46",
+          "youtubeId": "xHxBLcAP5us",
+          "date": null
+        },
+        {
+          "number": 47,
+          "title": "Episode 47",
+          "youtubeId": "1XVUJGWNs3A",
+          "date": null
+        },
+        {
+          "number": 48,
+          "title": "Episode 48",
+          "youtubeId": "kIZd7w0XE-E",
+          "date": null
+        },
+        {
+          "number": 49,
+          "title": "Episode 49",
+          "youtubeId": "aaPGgCreuME",
+          "date": null
+        },
+        {
+          "number": 50,
+          "title": "Episode 50",
+          "youtubeId": "mjHqenerhk0",
+          "date": "2026-12-04"
         }
       ],
       "genres": [
@@ -540,12 +1766,12 @@
       "malUrl": "https://myanimelist.net/anime/60636/Bleach__Sennen_Kessen-hen_-_Kashin-tan",
       "posterUrl": "https://cdn.myanimelist.net/images/anime/1275/158595l.jpg",
       "rating": 8.76,
-      "scheduleDay": "Kamis",
-      "scheduleTime": "23:30",
+      "scheduleDay": null,
+      "scheduleTime": null,
       "season": "Fall",
       "slug": "bleach-thousand-year-blood-war-the-calamity",
       "source": "Manga",
-      "status": "Ongoing",
+      "status": "Completed",
       "studio": "Pierrot Films",
       "synopsis": "Perang seribu tahun antara Shinigami dan Quincy mencapai titik paling genting ketika Raja Roh terancam dan tiga dunia berada di ambang kehancuran. Ichigo dan para kapten Gotei 13 bertarung habis-habisan melawan pasukan Yhwach. Setiap bankai dan pengorbanan menentukan nasib Soul Society.",
       "title": "Bleach: Sennen Kessen-hen - Kashin-tan",
@@ -554,7 +1780,13 @@
       "titleJapanese": "BLEACH 千年血戦篇-禍進譚-",
       "totalEpisodes": 10,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": "PLVxxYOPVrjyU",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLVxxYOPVrjyU",
+      "episodeRange": [
+        41,
+        50
+      ]
     },
     {
       "altTitle": "Shokugeki no Souma: Shin no Sara",
@@ -562,10 +1794,76 @@
       "duration": "23 menit",
       "episodes": [
         {
-          "date": "2026-12-09",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "2X1m5M9YEVw",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "xRjP4SOJnjw",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "taGVxD0emLY",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "EnmuMndrvD4",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "FpLF6IzRmP4",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "ClpvKK8MA6Y",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "3pRl9202gOY",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "OgquJF3GHj0",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "5STPVmzYZYU",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "NDSkwN8D3M0",
+          "date": null
+        },
+        {
           "number": 11,
           "title": "Episode 11",
-          "youtubeId": "4QtVpENSuJY"
+          "youtubeId": "4QtVpENSuJY",
+          "date": "2026-12-09"
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "KHTaiGHAvo0",
+          "date": "2026-12-12"
         }
       ],
       "genres": [
@@ -594,7 +1892,9 @@
       "titleJapanese": "食戟のソーマ 神ノ皿",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2019
+      "year": 2019,
+      "playlistId": null,
+      "playlistUrl": null
     },
     {
       "altTitle": "Gintama'",
@@ -602,10 +1902,208 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-11",
+          "number": 52,
+          "title": "Episode 52",
+          "youtubeId": "VajGo6BM0kM",
+          "date": null
+        },
+        {
+          "number": 53,
+          "title": "Episode 53",
+          "youtubeId": "VtIZoK6m7Lw",
+          "date": null
+        },
+        {
+          "number": 54,
+          "title": "Episode 54",
+          "youtubeId": "N6aVKUqQ3CA",
+          "date": null
+        },
+        {
+          "number": 55,
+          "title": "Episode 55",
+          "youtubeId": "FT2xQo16Dyw",
+          "date": null
+        },
+        {
+          "number": 56,
+          "title": "Episode 56",
+          "youtubeId": "04boiJMbCAo",
+          "date": null
+        },
+        {
+          "number": 57,
+          "title": "Episode 57",
+          "youtubeId": "audSmnhZOjo",
+          "date": null
+        },
+        {
+          "number": 58,
+          "title": "Episode 58",
+          "youtubeId": "MKVQzSiF7fE",
+          "date": null
+        },
+        {
+          "number": 59,
+          "title": "Episode 59",
+          "youtubeId": "l4WMtGpBlpE",
+          "date": null
+        },
+        {
+          "number": 60,
+          "title": "Episode 60",
+          "youtubeId": "ZKl5-0JxehI",
+          "date": null
+        },
+        {
+          "number": 61,
+          "title": "Episode 61",
+          "youtubeId": "q29nNjPlyEY",
+          "date": null
+        },
+        {
+          "number": 62,
+          "title": "Episode 62",
+          "youtubeId": "vGIcXECy39s",
+          "date": null
+        },
+        {
+          "number": 63,
+          "title": "Episode 63",
+          "youtubeId": "4vOMPAa9KeI",
+          "date": null
+        },
+        {
+          "number": 64,
+          "title": "Episode 64",
+          "youtubeId": "cfpJNk-5MmM",
+          "date": null
+        },
+        {
+          "number": 65,
+          "title": "Episode 65",
+          "youtubeId": "00TQvgV2R6Y",
+          "date": null
+        },
+        {
+          "number": 66,
+          "title": "Episode 66",
+          "youtubeId": "YvjxDUp8HRA",
+          "date": null
+        },
+        {
+          "number": 67,
+          "title": "Episode 67",
+          "youtubeId": "yxCJQzAkvWY",
+          "date": null
+        },
+        {
+          "number": 68,
+          "title": "Episode 68",
+          "youtubeId": "zf3qofCTP1M",
+          "date": null
+        },
+        {
+          "number": 69,
+          "title": "Episode 69",
+          "youtubeId": "r-s2p1HVjXg",
+          "date": null
+        },
+        {
+          "number": 70,
+          "title": "Episode 70",
+          "youtubeId": "obEm5jkLw8g",
+          "date": null
+        },
+        {
+          "number": 71,
+          "title": "Episode 71",
+          "youtubeId": "uWVMtkIraf4",
+          "date": null
+        },
+        {
+          "number": 72,
+          "title": "Episode 72",
+          "youtubeId": "VSG6P43ztXM",
+          "date": null
+        },
+        {
+          "number": 73,
+          "title": "Episode 73",
+          "youtubeId": "c74LnHAbh7M",
+          "date": null
+        },
+        {
+          "number": 74,
+          "title": "Episode 74",
+          "youtubeId": "aHRhPIvioBI",
+          "date": null
+        },
+        {
+          "number": 75,
+          "title": "Episode 75",
+          "youtubeId": "MxVI4jDZSjM",
+          "date": null
+        },
+        {
+          "number": 76,
+          "title": "Episode 76",
+          "youtubeId": "HKQyxoR3wzE",
+          "date": null
+        },
+        {
+          "number": 77,
+          "title": "Episode 77",
+          "youtubeId": "BoxGc6S3Lq4",
+          "date": null
+        },
+        {
+          "number": 78,
+          "title": "Episode 78",
+          "youtubeId": "HVT4eLiZ4tQ",
+          "date": null
+        },
+        {
+          "number": 79,
+          "title": "Episode 79",
+          "youtubeId": "bK-7TvpWM48",
+          "date": null
+        },
+        {
           "number": 80,
           "title": "Episode 80",
-          "youtubeId": "nciyD9pAfIM"
+          "youtubeId": "nciyD9pAfIM",
+          "date": "2026-12-11"
+        },
+        {
+          "number": 81,
+          "title": "Episode 81",
+          "youtubeId": "SEFjwFLbRjI",
+          "date": null
+        },
+        {
+          "number": 82,
+          "title": "Episode 82",
+          "youtubeId": "OsidTgcFruM",
+          "date": null
+        },
+        {
+          "number": 83,
+          "title": "Episode 83",
+          "youtubeId": "sXWdCgKeays",
+          "date": null
+        },
+        {
+          "number": 84,
+          "title": "Episode 84",
+          "youtubeId": "tCRDjdnVjoU",
+          "date": null
+        },
+        {
+          "number": 85,
+          "title": "Episode 85",
+          "youtubeId": "8IUR2eeOUNA",
+          "date": "2026-12-12"
         }
       ],
       "genres": [
@@ -623,12 +2121,12 @@
       "malUrl": "https://myanimelist.net/anime/9969/Gintama",
       "posterUrl": "https://cdn.myanimelist.net/images/anime/4/50361l.jpg",
       "rating": 9.02,
-      "scheduleDay": null,
+      "scheduleDay": "Sabtu",
       "scheduleTime": null,
       "season": "Spring",
       "slug": "gintama-season-2",
       "source": "Manga",
-      "status": "Completed",
+      "status": "Ongoing",
       "studio": "Sunrise",
       "synopsis": "Di Edo yang dikuasai alien Amanto, samurai pengangguran Gintoki menjalankan usaha serabutan Yorozuya bersama Shinpachi dan Kagura. Pekerjaan apa pun mereka terima, dari mencari kucing sampai menghadapi organisasi kriminal. Di balik kekonyolannya, trio ini selalu berdiri membela orang-orang yang mereka sayangi.",
       "title": "Gintama'",
@@ -637,7 +2135,9 @@
       "titleJapanese": "銀魂'",
       "totalEpisodes": 51,
       "type": "TV",
-      "year": 2011
+      "year": 2011,
+      "playlistId": null,
+      "playlistUrl": null
     },
     {
       "altTitle": "Yuru Camp Season 3",
@@ -645,10 +2145,76 @@
       "duration": "23 menit",
       "episodes": [
         {
-          "date": "2026-12-07",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "7VsWTso9Jh0",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "E_qQIfQ5nm8",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "mC_TWRbHBJ0",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "hjH-9spFzAk",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "Iqf-ht85z4I",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "0G1l_Q12cYE",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "566Ymo9ofhY",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "KI_wflDAUbM",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "-jCjNzU-RBs",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "wWV5iUfckxM",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "AttnDAzqYCw",
+          "date": null
+        },
+        {
           "number": 12,
           "title": "Episode 12",
-          "youtubeId": "ZSCAt1cntLg"
+          "youtubeId": "ZSCAt1cntLg",
+          "date": "2026-12-11"
         }
       ],
       "genres": [
@@ -676,7 +2242,13 @@
       "titleJapanese": "ゆるキャン△ SEASON3",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2024
+      "year": 2024,
+      "playlistId": "PLMcTRiaQzlWM",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLMcTRiaQzlWM",
+      "episodeRange": [
+        1,
+        12
+      ]
     },
     {
       "altTitle": "Saijaku Tamer wa Gomi Hiroi no Tabi wo Hajimemashita",
@@ -684,10 +2256,76 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-11-28",
           "number": 1,
-          "title": "Episode 1",
-          "youtubeId": "998x3MGkonc"
+          "title": "Episode 01",
+          "youtubeId": "998x3MGkonc",
+          "date": "2026-11-28"
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "oudTIgLYqtw",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "PRy649jntsc",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "d0INZh_XQb0",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "6zz2rUeQNHg",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "-1HHhhljHfI",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "LaaSboJ6MKI",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "f80-nijOxY4",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "NfggcGRZDB8",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "hRtI78urZic",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "93uJbQUCqFE",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "V9m0mNmBSLE",
+          "date": "2026-11-26"
         }
       ],
       "genres": [
@@ -717,7 +2355,9 @@
       "titleJapanese": "最弱テイマーはゴミ拾いの旅を始めました。",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2024
+      "year": 2024,
+      "playlistId": "PLAAnJmQKxdtg",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLAAnJmQKxdtg"
     },
     {
       "altTitle": "Hotel Inhumans Season 2",
@@ -725,10 +2365,76 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-12",
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "cG3BJEigkTQ",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "9KDJZz0A8-Y",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "0cIWuhSXMZk",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "hvHCOvfSphg",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "TuT2pFBZ_7E",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "8SyEGWgeerc",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "BV_tPVYKA58",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "d4yTCcEBY0s",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "yMQ1jUADkCg",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "R1_ZGn5QXjE",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "qOsbGKkT9Ng",
+          "date": null
+        },
+        {
           "number": 24,
           "title": "Episode 24",
-          "youtubeId": "mSDXc9hU43k"
+          "youtubeId": "mSDXc9hU43k",
+          "date": "2026-12-13"
         }
       ],
       "genres": [
@@ -755,7 +2461,13 @@
       "titleJapanese": "ホテル・インヒューマンズ 第2期",
       "totalEpisodes": 13,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": "PLNAQymMf9eaafWnJbVvY1UuQ0sivARqmF",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLNAQymMf9eaafWnJbVvY1UuQ0sivARqmF",
+      "episodeRange": [
+        13,
+        24
+      ]
     },
     {
       "altTitle": "Tetsuryou! Meet with Tetsudou Musume",
@@ -763,10 +2475,64 @@
       "duration": "24 menit",
       "episodes": [
         {
-          "date": "2026-12-15",
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "HIm7XUDME4A",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "TZ3juWiDd_w",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "sbzFeo9bFaU",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "fUDecLFtU6U",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "1XkmdcmfhG8",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "JST2vQeUJzk",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "KgcwXP1tV9s",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "thuVmKfSgjA",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "nU2Ny8zHhTI",
+          "date": null
+        },
+        {
           "number": 10,
           "title": "Episode 10",
-          "youtubeId": "K2qI7teYXkY"
+          "youtubeId": "K2qI7teYXkY",
+          "date": "2026-12-10"
         }
       ],
       "genres": [
@@ -795,15 +2561,4836 @@
       "titleJapanese": "てつりょー！meet with 鉄道むすめ",
       "totalEpisodes": 12,
       "type": "TV",
-      "year": 2026
+      "year": 2026,
+      "playlistId": null,
+      "playlistUrl": null
+    },
+    {
+      "slug": "tensei-shitara-ken-deshita-ii",
+      "title": "Tensei shitara Ken deshita II",
+      "titleId": "Reincarnated as a Sword Season 2",
+      "titleEnglish": "Reincarnated as a Sword Season 2",
+      "altTitle": "Tensei shitara Ken deshita II",
+      "titleJapanese": "転生したら剣でした II",
+      "malQuery": "Tensei shitara Ken deshita II",
+      "malId": 53913,
+      "malUrl": "https://myanimelist.net/anime/53913",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1725/160874l.jpg",
+      "rating": 7.48,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "C2C",
+      "duration": "23 menit",
+      "source": "Light novel",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Reincarnation"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Rabu",
+      "scheduleTime": null,
+      "synopsis": "Fran dan pedang guru Shishou melanjutkan perjalanan mereka setelah peristiwa musim pertama. Di musim kedua ini mereka menghadapi wilayah baru, musuh yang lebih kuat, dan rahasia masa lalu sang pedang yang perlahan terungkap.",
+      "playlistId": "PLDv-inCJtX5A",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLDv-inCJtX5A",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "WxPooXGmXw4",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "Ba6WhQmXYFA",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "JswZ1gvpLmg",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "gnMCICd1yVo",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "CbVdxlT7Nq0",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "vpt03mcP_ak",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "BJ2JUiw1TsM",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "xgNa3XLU8tc",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "wSuAOT6X6yA",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "-_M3EzJ3k4A",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "gLWs4B01YOM",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "slug": "kizu-darake-seijo-yori-houfuku-wo-komete-season-2",
+      "title": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
+      "titleId": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+      "titleEnglish": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+      "altTitle": "Kizu darake Seijo yori Houfuku wo Komete",
+      "titleJapanese": "傷だらけ聖女より報復をこめて Season2",
+      "malQuery": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
+      "malId": 64180,
+      "malUrl": "https://myanimelist.net/anime/64180",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1782/158664l.jpg",
+      "rating": 6.66,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "Imagica Infos",
+      "duration": "13 menit",
+      "source": "Web manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Kamis",
+      "scheduleTime": null,
+      "synopsis": "Sang santa yang dikhianati dan dipenjara oleh orang-orang terdekatnya melanjutkan rencana balas dendamnya di musim kedua. Dengan luka yang belum sembuh, ia menyusun langkah demi langkah untuk membalikkan keadaan.",
+      "playlistId": "PLfcyWEKhC9fA",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLfcyWEKhC9fA",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "76ArcxYrhpM",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "_tsTG_Wb80M",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "7VvPut-ynLI",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "SHdo7vgaBI0",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "8V7yEYKWpx4",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "7lhaRzFYUhA",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "DSogohByLE0",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "f6rlroKO0Gk",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "Mqc4Ujug3NA",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "WvFnMbiUGuc",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "slug": "dark-machine-the-animation",
+      "title": "Dark Machine: The Animation",
+      "titleId": "Dark Machine: The Animation",
+      "titleEnglish": "Dark Machine: The Animation",
+      "altTitle": "Dark Machine",
+      "titleJapanese": "DARK MACHINE -The Animation-",
+      "malQuery": "Dark Machine: The Animation",
+      "malId": 59415,
+      "malUrl": "https://myanimelist.net/anime/59415",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1465/153763l.jpg",
+      "rating": 5.44,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "Production +h.",
+      "duration": "22 menit",
+      "source": "Mixed media",
+      "totalEpisodes": 11,
+      "genres": [
+        "Mecha",
+        "Video Game"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Selasa",
+      "scheduleTime": null,
+      "synopsis": "Di dunia yang dikuasai permainan mecha kompetitif, seorang pemain muda terseret ke dalam pertarungan mesin raksasa yang taruhannya jauh lebih besar dari sekadar kemenangan. Batas antara gim dan kenyataan pun mulai kabur.",
+      "playlistId": "PLTaVifuXx1gY",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLTaVifuXx1gY",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "OMcHAFWc3Xk",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "wYzOnRyfRlU",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "YhHnyhzRY-g",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "-XeHuZVIOQo",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "DcSctrwUP7k",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "lap-iE9LrH8",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "nE2BDJ3WhgQ",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "qr0IG4JqLr4",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "V4J0RdSE9gU",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "lAk0eGtLNNI",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "slug": "magic-knight-rayearth-2026",
+      "title": "Magic Knight Rayearth (2026)",
+      "titleId": "Pendekar Ajaib Rayearth",
+      "titleEnglish": "Magic Knight Rayearth (2026)",
+      "altTitle": "Magic Knight Rayearth",
+      "titleJapanese": "魔法騎士レイアース",
+      "malQuery": "Magic Knight Rayearth (2026)",
+      "malId": 59204,
+      "malUrl": "https://myanimelist.net/anime/59204",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1478/160268l.jpg",
+      "rating": 7.11,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "E&H Production",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": null,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Isekai",
+        "Shoujo"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Rabu",
+      "scheduleTime": null,
+      "synopsis": "Tiga siswi sekolah dipanggil ke dunia Cephiro yang dilanda kekacauan dan ditugaskan menjadi Ksatria Sihir legendaris. Dengan pedang, sihir, dan robot raksasa Mashin, mereka berjuang menyelamatkan sang putri dan dunia itu.",
+      "playlistId": "PLMWSC8p4YzUA",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLMWSC8p4YzUA",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "w75V10TxWfA",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "Oto9_q9Ceyg",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "vuGEuUjWUJM",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "_87bTqL-Tro",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "Ls03gz39zhY",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "ZAvt7IyqJfQ",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "6cl4-qXZJjc",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "2wr7gsAIfxQ",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "3kEdfum4CNg",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "2SG8gUiLYbI",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "slug": "choujun-choujou-senpai",
+      "title": "Choujun! Choujou-senpai",
+      "titleId": "Polisi Psikis Choujun Senpai",
+      "titleEnglish": "Super Psychic Policeman Chojo",
+      "altTitle": "Super Psychic Policeman Chojo",
+      "titleJapanese": "超巡!超条先輩",
+      "malQuery": "Choujun! Choujou-senpai",
+      "malId": 62696,
+      "malUrl": "https://myanimelist.net/anime/62696",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1874/160335l.jpg",
+      "rating": 6.7,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "Arvo Animation",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Comedy",
+        "Adult Cast",
+        "Gag Humor",
+        "Super Power",
+        "Shounen"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Selasa",
+      "scheduleTime": null,
+      "synopsis": "Seorang polisi pendatang baru harus berpasangan dengan senpai berkekuatan psikis yang eksentrik dan sulit ditebak. Kasus-kasus kriminal yang mereka tangani selalu berakhir kacau, kocak, dan tak terduga.",
+      "playlistId": "PLZtH78bIOE14",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLZtH78bIOE14",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "F_pz-UjTDLw",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "A2eYvhip16M",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "ZDVpkBJm-TA",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "YtERBKFI3Cs",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "4Fqjv1YC_pU",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "f1H_jmjF5Hw",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "xqPj2OX03_o",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "VZJbNTW0tDo",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "DifCNMFMOo8",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "jITMuRFUCEk",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "CmLj_4dlENE",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "slug": "mahou-shoujo-ikusei-keikaku-restart",
+      "title": "Mahou Shoujo Ikusei Keikaku: Restart",
+      "titleId": "Proyek Pengembangan Gadis Sihir: Restart",
+      "titleEnglish": "Magical Girl Raising Project: Restart",
+      "altTitle": "Magical Girl Raising Project: Restart",
+      "titleJapanese": "魔法少女育成計画 restart",
+      "malQuery": "Mahou Shoujo Ikusei Keikaku: Restart",
+      "malId": 54344,
+      "malUrl": "https://myanimelist.net/anime/54344",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1518/160127l.jpg",
+      "rating": 6.62,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "SynergySP",
+      "duration": "24 menit",
+      "source": "Light novel",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Suspense",
+        "Gore",
+        "High Stakes Game",
+        "Mahou Shoujo",
+        "Survival"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Senin",
+      "scheduleTime": null,
+      "synopsis": "Para gadis sihir kembali terseret ke dalam permainan mematikan yang memaksa mereka saling berhadapan. Di babak Restart ini, aturan baru dan peserta baru membuat pertarungan bertahan hidup semakin kejam.",
+      "playlistId": "PLPemq3bhFHBA",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPemq3bhFHBA",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "rC1vbSm3AaI",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "8taAaezgKfw",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "cC-pc8xAxwE",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "C03XEGOCO-E",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "2cmuhg6gmMQ",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "ZyfZBjsoZ9c",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "e3ZdzO15ztc",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "9b95FGgi8CQ",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "BNURoxvIAjA",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "RegFXpRG71c",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "21XJjimaIh0",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-w",
+      "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "titleId": "Penyihir Pemberi Cheat yang Dipecat Menikmati Kehidupan Keduanya yang Bebas",
+      "titleEnglish": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "altTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "titleJapanese": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+      "malQuery": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "malId": 63431,
+      "malUrl": "https://myanimelist.net/anime/63431",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1963/160339l.jpg",
+      "rating": 7.32,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "P.A. Works",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Selasa",
+      "scheduleTime": null,
+      "synopsis": "Rein, penyihir pemberi penguat (enchanter), dipecat dari guild-nya setelah semua perlengkapan anggota guild selesai ia perkuat. Ia mengambil kembali mana yang pernah ia tanamkan dan memulai hidup bebas sebagai petualang dengan kemampuan cheat-nya.",
+      "playlistId": "PLdr9D6IqDUpc",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLdr9D6IqDUpc",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "x3YrMkhavc0",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "IPpvBH5PBUI",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "EV8KYUu6gh4",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "bNeKx_MbYiQ",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "I5uiOpuUr2E",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "y8hPFpi3ntA",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "kq9-gEkW9gc",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "UyhGo2t4hhk",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "vYQ4zOwKHjY",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "bTa8W4nfUgI",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "xHw86kZQUmE",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "slug": "battle-spirits-re-zekkai-no-kuu",
+      "title": "Battle Spirits [Re] Zekkai no Kuu",
+      "titleId": "Battle Spirits [Re]: Kuu dari Alam Terlarang",
+      "titleEnglish": "Battle Spirits [Re] Zekkai no Ku",
+      "altTitle": "Battle Spirits [Re] Zekkai no Kuu",
+      "titleJapanese": "Battle Spirits [Re] 絶界の空",
+      "malQuery": "Battle Spirits [Re] Zekkai no Kuu",
+      "malId": 63818,
+      "malUrl": "https://myanimelist.net/anime/63818",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1135/159762l.jpg",
+      "rating": 5.44,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "Bandai Namco Pictures",
+      "duration": "24 menit",
+      "source": "Card game",
+      "totalEpisodes": null,
+      "genres": [
+        "Fantasy",
+        "Sejarah",
+        "Strategy Game"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Selasa",
+      "scheduleTime": null,
+      "synopsis": "Pertarungan kartu Battle Spirits membawa para pemainnya ke alam terlarang yang berbahaya. Kuu dan rekan-rekannya harus bertarung dengan spirit mereka untuk bertahan dan mengungkap misteri dunia itu.",
+      "playlistId": "PLPckDYyPdKXY",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPckDYyPdKXY",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "jetdeHaUhuE",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "HizN0YIddZw",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "H1wcX2S73bw",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "KGYbY1RAy1A",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "INiXnG6Yj4k",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "DXfNkWupVoc",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "jlFRnMLWmQg",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "GVLVMFn_qOQ",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "zNMmbNGaTLo",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "e6vXJuVcIvk",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "slug": "fx-senshi-kurumi-chan",
+      "title": "FX Senshi Kurumi-chan",
+      "titleId": "Kurumi si Pejuang Forex",
+      "titleEnglish": "FX Fighter Kurumi-chan",
+      "altTitle": "FX Fighter Kurumi-chan",
+      "titleJapanese": "FX戦士くるみちゃん",
+      "malQuery": "FX Senshi Kurumi-chan",
+      "malId": 63337,
+      "malUrl": "https://myanimelist.net/anime/63337",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1928/160253l.jpg",
+      "rating": 6.95,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "Passione",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Adult Cast",
+        "Psychological",
+        "Seinen"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Kamis",
+      "scheduleTime": null,
+      "synopsis": "Kurumi, mahasiswi biasa, terjun ke dunia trading forex yang brutal demi membalas dendam atas kehancuran keluarganya akibat utang. Grafik naik-turun mata uang menjadi medan pertarungan yang menegangkan baginya.",
+      "playlistId": "PLUsOrZW3Bq_k",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLUsOrZW3Bq_k",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "i_9zzsmaPbk",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "5MMpwOC89tU",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "idhzoYmtIcs",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "zD36bg3Zd6k",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "UusWB1ExDq8",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "SMCLeU5FRJQ",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "tQCQ8mkSG1g",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "4loOjYWVBo0",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "MJK1uVFIOJ8",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "TGcBUyJJiC0",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "ho8SJqLBCI0",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "slug": "yuusanchi-from-yuu-hachi",
+      "title": "Yuusanchi! from Yuu-hachi",
+      "titleId": "YU-SANCHi! dari YU-HACHi",
+      "titleEnglish": "Yuusanchi! from Yuu-hachi",
+      "altTitle": "Yuusanchi! from Yuu-hachi",
+      "titleJapanese": "ゆうさんち！from 遊ハち",
+      "malQuery": "Yuusanchi! from Yuu-hachi",
+      "malId": 64717,
+      "malUrl": "https://myanimelist.net/anime/64717",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1974/159260l.jpg",
+      "rating": 0,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2026,
+      "season": "Fall",
+      "studio": "Fanworks",
+      "duration": "1 menit",
+      "source": "Web manga",
+      "totalEpisodes": null,
+      "genres": [
+        "Comedy",
+        "Gag Humor"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Kamis",
+      "scheduleTime": null,
+      "synopsis": "Anime pendek tentang keseharian Yuusanchi dan kawan-kawannya yang penuh tingkah lucu. Setiap episode berdurasi singkat dengan humor ringan yang mudah diikuti.",
+      "playlistId": "PLQuzJQClycxs",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLQuzJQClycxs",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "xAHTRsd5VZM",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "gW9VqEQTqCI",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "uAVj6aO64W0",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "mnk1WQFDaF0",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "C3x_j5AKvTQ",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "2uHZIX72dNw",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "V9tbz_-zOGo",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "EFcjnWNLEdY",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "AMxH99OAZCk",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "zeX35gfcs40",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "slug": "boku-no-hero-academia-final-season",
+      "title": "Boku no Hero Academia: Final Season",
+      "titleId": "My Hero Academia Season 8 Final",
+      "titleEnglish": "My Hero Academia Final Season",
+      "altTitle": "My Hero Academia Final Season",
+      "titleJapanese": "僕のヒーローアカデミア FINAL SEASON",
+      "malQuery": "Boku no Hero Academia: Final Season",
+      "malId": 60098,
+      "malUrl": "https://myanimelist.net/anime/60098",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1959/151055l.jpg",
+      "rating": 8.7,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2025,
+      "season": "Fall",
+      "studio": "Bones Film",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 11,
+      "genres": [
+        "Action",
+        "School",
+        "Super Power",
+        "Shounen"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Musim terakhir My Hero Academia: perang besar antara pahlawan dan penjahat mencapai puncaknya. Deku dan kawan-kawan menghadapi All For One dan Shigaraki dalam pertarungan penentuan nasib masyarakat super.",
+      "playlistId": "PLNAQymMf9eaYQz8ONbb2fDNoC6ZL89jC2",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLNAQymMf9eaYQz8ONbb2fDNoC6ZL89jC2",
+      "episodes": [
+        {
+          "number": 160,
+          "title": "Episode 160",
+          "youtubeId": "RBQYeuZ9DKI",
+          "date": null
+        },
+        {
+          "number": 161,
+          "title": "Episode 161",
+          "youtubeId": "6JxOHo-Ig5Q",
+          "date": null
+        },
+        {
+          "number": 162,
+          "title": "Episode 162",
+          "youtubeId": "scd5cENGDBY",
+          "date": null
+        },
+        {
+          "number": 163,
+          "title": "Episode 163",
+          "youtubeId": "kbeJQ28Rx5Q",
+          "date": null
+        },
+        {
+          "number": 164,
+          "title": "Episode 164",
+          "youtubeId": "U9t-04SC7V0",
+          "date": null
+        },
+        {
+          "number": 165,
+          "title": "Episode 165",
+          "youtubeId": "4VSqLonLfxo",
+          "date": null
+        },
+        {
+          "number": 166,
+          "title": "Episode 166",
+          "youtubeId": "jUxRi84mhm8",
+          "date": null
+        },
+        {
+          "number": 167,
+          "title": "Episode 167",
+          "youtubeId": "ZR08qikEh3c",
+          "date": null
+        },
+        {
+          "number": 168,
+          "title": "Episode 168",
+          "youtubeId": "wA3a9o43rmg",
+          "date": null
+        },
+        {
+          "number": 169,
+          "title": "Episode 169",
+          "youtubeId": "hQW5_aF7LSo",
+          "date": null
+        },
+        {
+          "number": 170,
+          "title": "Episode 170",
+          "youtubeId": "_QcHfKzZiNA",
+          "date": "2026-09-23"
+        }
+      ],
+      "episodeRange": [
+        160,
+        170
+      ]
+    },
+    {
+      "slug": "fumetsu-no-anata-e-season-3",
+      "title": "Fumetsu no Anata e Season 3",
+      "titleId": "To Your Eternity Season 3",
+      "titleEnglish": "To Your Eternity Season 3",
+      "altTitle": "To Your Eternity Season 3",
+      "titleJapanese": "不滅のあなたへ Season3",
+      "malQuery": "Fumetsu no Anata e Season 3",
+      "malId": 54703,
+      "malUrl": "https://myanimelist.net/anime/54703",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1140/152364l.jpg",
+      "rating": 7.42,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2025,
+      "season": "Fall",
+      "studio": "Drive",
+      "duration": "25 menit",
+      "source": "Manga",
+      "totalEpisodes": 22,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Supernatural",
+        "Shounen"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Fushi, makhluk abadi yang bisa mengambil wujud apa pun yang pernah ia temui, melanjutkan perjalanannya di era modern. Ia belajar lagi tentang manusia, kehilangan, dan arti hidup bersama orang-orang baru.",
+      "playlistId": "PLNAQymMf9eaZaxO-8gRedu_ZfoyeFLlV5",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLNAQymMf9eaZaxO-8gRedu_ZfoyeFLlV5",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "EZmJfcZbzUo",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "XMViqzkL3YM",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "7vtNFBavmCE",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "kqA7Im5fZSw",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "WTzV0YoTyh4",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "Dc-FF1V5DRM",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "Bhmdb84kmws",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "PWSa1C6Dkvs",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "WOhxovXZcJk",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "kWJilzTSoys",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "EldWBFJV2l8",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "MqwcxKxXYq0",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "KztjM3cfueU",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "FEKs2FKj8hU",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "oN7pKTgmXj8",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "it51xiJWXio",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "ZEKz4KQ9scI",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "7Jq930hCo-I",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "w5YMUJ5HSb4",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "SfhsO33FCO4",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "vVntQUy5Rt4",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "FedT1EdKLac",
+          "date": "2026-03-29"
+        }
+      ]
+    },
+    {
+      "slug": "kidou-senshi-gundam-00-second-season",
+      "title": "Kidou Senshi Gundam 00 Second Season",
+      "titleId": "Mobile Suit Gundam 00 Season 2",
+      "titleEnglish": "Mobile Suit Gundam 00: Second Season",
+      "altTitle": "Mobile Suit Gundam 00 Second Season",
+      "titleJapanese": "機動戦士ガンダム00 セカンドシーズン",
+      "malQuery": "Kidou Senshi Gundam 00 Second Season",
+      "malId": 3927,
+      "malUrl": "https://myanimelist.net/anime/3927",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/9/12782l.jpg",
+      "rating": 8.07,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2008,
+      "season": "Fall",
+      "studio": "Sunrise",
+      "duration": "24 menit",
+      "source": "Original",
+      "totalEpisodes": 25,
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Mecha",
+        "Military",
+        "Space"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Selasa",
+      "scheduleTime": null,
+      "synopsis": "Empat tahun setelah Celestial Being dinyatakan hancur, Setsuna dan kawan-kawan kembali berkumpul menghadapi A-LAWS, pasukan federasi yang menindas dengan dalih perdamaian. Gundam kembali turun ke medan perang.",
+      "playlistId": "PLfHaiKxuBxS4",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLfHaiKxuBxS4",
+      "episodes": [
+        {
+          "number": 26,
+          "title": "Episode 26",
+          "youtubeId": "_QKdVVU139s",
+          "date": null
+        },
+        {
+          "number": 27,
+          "title": "Episode 27",
+          "youtubeId": "U6v2XtD2y_E",
+          "date": null
+        },
+        {
+          "number": 28,
+          "title": "Episode 28",
+          "youtubeId": "fwsN67PT3cc",
+          "date": null
+        },
+        {
+          "number": 29,
+          "title": "Episode 29",
+          "youtubeId": "G2ctDwk1BGA",
+          "date": null
+        },
+        {
+          "number": 30,
+          "title": "Episode 30",
+          "youtubeId": "w3BjVIPJW_s",
+          "date": null
+        },
+        {
+          "number": 31,
+          "title": "Episode 31",
+          "youtubeId": "Nv7QutxGrQY",
+          "date": null
+        },
+        {
+          "number": 32,
+          "title": "Episode 32",
+          "youtubeId": "PZYm00DxcRc",
+          "date": null
+        },
+        {
+          "number": 33,
+          "title": "Episode 33",
+          "youtubeId": "J93WMu9M2eA",
+          "date": null
+        },
+        {
+          "number": 34,
+          "title": "Episode 34",
+          "youtubeId": "RNP1pHC6W-I",
+          "date": null
+        },
+        {
+          "number": 35,
+          "title": "Episode 35",
+          "youtubeId": "pv8p9p8liS0",
+          "date": null
+        },
+        {
+          "number": 36,
+          "title": "Episode 36",
+          "youtubeId": "geRwdKX75ek",
+          "date": null
+        },
+        {
+          "number": 37,
+          "title": "Episode 37",
+          "youtubeId": "iYDOt9I4ajI",
+          "date": null
+        },
+        {
+          "number": 38,
+          "title": "Episode 38",
+          "youtubeId": "JYLI8brQt2w",
+          "date": null
+        },
+        {
+          "number": 39,
+          "title": "Episode 39",
+          "youtubeId": "KdX1gQ88gns",
+          "date": null
+        },
+        {
+          "number": 40,
+          "title": "Episode 40",
+          "youtubeId": "N3i4TvdjKy4",
+          "date": null
+        },
+        {
+          "number": 41,
+          "title": "Episode 41",
+          "youtubeId": "w6glAkxfxnE",
+          "date": null
+        },
+        {
+          "number": 42,
+          "title": "Episode 42",
+          "youtubeId": "ggbkBSI5RiE",
+          "date": null
+        },
+        {
+          "number": 43,
+          "title": "Episode 43",
+          "youtubeId": "Hi1airyoGAE",
+          "date": null
+        },
+        {
+          "number": 44,
+          "title": "Episode 44",
+          "youtubeId": "-u5F8OIq3sU",
+          "date": null
+        },
+        {
+          "number": 45,
+          "title": "Episode 45",
+          "youtubeId": "OF0SSXyoilI",
+          "date": "2026-12-15"
+        }
+      ],
+      "episodeRange": [
+        26,
+        50
+      ]
+    },
+    {
+      "slug": "nintama-rantarou",
+      "title": "Nintama Rantarou",
+      "titleId": "Ninjaboy Rantaro Season 28",
+      "titleEnglish": "Ninjaboy Rantaro",
+      "altTitle": "Ninja Boy Rantaro",
+      "titleJapanese": "忍たま乱太郎",
+      "malQuery": "Nintama Rantarou",
+      "malId": 1199,
+      "malUrl": "https://myanimelist.net/anime/1199",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/6/74028l.jpg",
+      "rating": 7.11,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 1993,
+      "season": "Spring",
+      "studio": "Ajia-do",
+      "duration": "10 menit",
+      "source": "Manga",
+      "totalEpisodes": null,
+      "genres": [
+        "Comedy",
+        "Kids"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": "Selasa",
+      "scheduleTime": null,
+      "synopsis": "Rantaro, Shinbei, dan Kirimaru adalah murid Akademi Ninja yang selalu membuat kekacauan kocak di sekolah dan sekitarnya. Musim ke-28 anime anak legendaris ini penuh petualangan ringan dan humor slapstick.",
+      "playlistId": "PLbWWBqoon0vo",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLbWWBqoon0vo",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "e0mToaPbGg8",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "QQlk0wXEbMY",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "SRG6gi8rSt8",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "hjlK-PG8iZk",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "2dSSP4EhkVY",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "C03tsrgURDQ",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "WXSJPnsS0A8",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "yozK0QqsE5o",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "cARIwQtvFAM",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "AnZtUPs_eV4",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "P4kOm_BUtL4",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "ZG4zDmV11iM",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "4I8TcU07k8c",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "TvczwbA-MZs",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "QVc03PGWATg",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "w8UW-hMruVA",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "kb4u8lcuglk",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "_thvmzUB_F0",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "j7vpnZ7iYa8",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "-yYhZOoqiGQ",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "jMXI_4N2PGg",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "1dC47oXCEr0",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "MJrjpM_29Sk",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "OV0Use-CRA0",
+          "date": null
+        },
+        {
+          "number": 25,
+          "title": "Episode 25",
+          "youtubeId": "7Gf7DwRK9uo",
+          "date": null
+        },
+        {
+          "number": 26,
+          "title": "Episode 26",
+          "youtubeId": "HJg9b0AzaRw",
+          "date": null
+        },
+        {
+          "number": 27,
+          "title": "Episode 27",
+          "youtubeId": "_NN-4Yq-4nI",
+          "date": null
+        },
+        {
+          "number": 28,
+          "title": "Episode 28",
+          "youtubeId": "SyK1bS-yisg",
+          "date": null
+        },
+        {
+          "number": 29,
+          "title": "Episode 29",
+          "youtubeId": "AqCjOfPVPKs",
+          "date": null
+        },
+        {
+          "number": 30,
+          "title": "Episode 30",
+          "youtubeId": "xI4-JUfeoU0",
+          "date": null
+        },
+        {
+          "number": 31,
+          "title": "Episode 31",
+          "youtubeId": "zShi4zQEoOs",
+          "date": null
+        },
+        {
+          "number": 32,
+          "title": "Episode 32",
+          "youtubeId": "9AeqDRvQM7Y",
+          "date": null
+        },
+        {
+          "number": 33,
+          "title": "Episode 33",
+          "youtubeId": "pgEX8qRbW_U",
+          "date": null
+        },
+        {
+          "number": 34,
+          "title": "Episode 34",
+          "youtubeId": "zgvQCJB8tpg",
+          "date": null
+        },
+        {
+          "number": 35,
+          "title": "Episode 35",
+          "youtubeId": "UwTG2bFvE74",
+          "date": null
+        },
+        {
+          "number": 36,
+          "title": "Episode 36",
+          "youtubeId": "wUnBR1_Pe9w",
+          "date": null
+        },
+        {
+          "number": 37,
+          "title": "Episode 37",
+          "youtubeId": "UyZ64Y8hE70",
+          "date": null
+        },
+        {
+          "number": 38,
+          "title": "Episode 38",
+          "youtubeId": "3ggsDj04J2I",
+          "date": null
+        },
+        {
+          "number": 39,
+          "title": "Episode 39",
+          "youtubeId": "nzF9zvDxQ1U",
+          "date": null
+        },
+        {
+          "number": 40,
+          "title": "Episode 40",
+          "youtubeId": "BSKSvsXFX1M",
+          "date": null
+        },
+        {
+          "number": 41,
+          "title": "Episode 41",
+          "youtubeId": "vESz51mU7KU",
+          "date": null
+        },
+        {
+          "number": 42,
+          "title": "Episode 42",
+          "youtubeId": "skLOvETqZ34",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "slug": "oniichan-wa-oshimai",
+      "title": "Oniichan wa Oshimai!",
+      "titleId": "ONIMAI: I'm Now Your Sister!",
+      "titleEnglish": "Onimai: I'm Now Your Sister!",
+      "altTitle": "ONIMAI: I'm Now Your Sister!",
+      "titleJapanese": "お兄ちゃんはおしまい！",
+      "malQuery": "Oniichan wa Oshimai!",
+      "malId": 51678,
+      "malUrl": "https://myanimelist.net/anime/51678",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1058/131632l.jpg",
+      "rating": 7.64,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2023,
+      "season": "Winter",
+      "studio": "Studio Bind",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Comedy",
+        "CGDCT",
+        "Magical Sex Shift",
+        "School",
+        "Shounen"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Mahiro, pemuda pengangguran, terbangun dan mendapati tubuhnya berubah menjadi gadis kecil akibat eksperimen adiknya, Mihari. Ia terpaksa menjalani hidup baru sebagai \"adik perempuan\" sambil beradaptasi dengan dunia di luar kamarnya.",
+      "playlistId": "PLNAQymMf9eaYJZdl3_y3WAY9wufqB8eTn",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLNAQymMf9eaYJZdl3_y3WAY9wufqB8eTn",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "_lFbHLmjF8E",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "C7vNke5E4L8",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "OJBuIpi-Uv4",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "huTKm4ROxDw",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "H4DYarhk_X4",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "VF7yInmuveM",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "0gui0xUvDkk",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "YwIzcNKTD3w",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "hFytjrB8m50",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "fOrWXZFaoAs",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "cZmLmLXfYkk",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "Fo1ZP6_hsOc",
+          "date": "2026-06-22"
+        }
+      ]
+    },
+    {
+      "slug": "hametsu-no-oukoku",
+      "title": "Hametsu no Oukoku",
+      "titleId": "The Kingdoms of Ruin",
+      "titleEnglish": "The Kingdoms of Ruin",
+      "altTitle": "The Kingdoms of Ruin",
+      "titleJapanese": "はめつのおうこく",
+      "malQuery": "Hametsu no Oukoku",
+      "malId": 54362,
+      "malUrl": "https://myanimelist.net/anime/54362",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1610/138189l.jpg",
+      "rating": 6.22,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2023,
+      "season": "Fall",
+      "studio": "Yokohama Animation Lab",
+      "duration": "24 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Gore",
+        "Shounen"
+      ],
+      "channel": "Ani-One Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Di dunia tempat sihir digantikan teknologi, para penyihir diburu dan dibantai oleh kekaisaran. Adonis, murid penyihir yang gurunya dibunuh di depan matanya, bersumpah membalas dendam pada seluruh umat manusia.",
+      "playlistId": "PLScAfDnCDpRU",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLScAfDnCDpRU",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "HfCf0uFEoYc",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "-30xD6qErWE",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "bNlWbTA8yX8",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "uOBeypKP6Is",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "JJobf_pYwSw",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "FRn4sj1MoTQ",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "NHbdpoFSTZY",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "w-qTBDRyf3c",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "LLPONflkWy4",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "G0MUXYNmj4k",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "MFz-AnEfSXM",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "6en2twlj5OE",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "slug": "dandadan",
+      "title": "Dandadan",
+      "titleId": "DAN DA DAN",
+      "titleEnglish": "Dan Da Dan",
+      "altTitle": "Dandadan",
+      "titleJapanese": "ダンダダン",
+      "malQuery": "Dandadan",
+      "malId": 57334,
+      "malUrl": "https://myanimelist.net/anime/57334/Dandadan",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1584/143719l.jpg",
+      "rating": 8.37,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2024,
+      "season": "Fall",
+      "studio": "Science SARU",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Momo, gadis yang percaya hantu tapi tidak percaya alien, dan Okarun, cowok yang sebaliknya, saling menantang membuktikan keyakinan masing-masing. Hasilnya: keduanya benar, dan hidup mereka berubah jadi kekacauan supranatural yang seru.",
+      "playlistId": "PLPanbgyToztbzIUgfv2T07P0LUrQ7fhw0",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztbzIUgfv2T07P0LUrQ7fhw0",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "yKp3XhWYPQg",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "eyHQVSAa3TY",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "uiDQmAyk7Kc",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "XnqD9tsF6Oo",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "5a3crIQ76sI",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "HT4JdL-VuDA",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "ScWcSYbFpxU",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "8OtuTzAPmzY",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "mlB0zhU1E3s",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "rbbOfU_gy9A",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "YrysEsu4JoY",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "zW3vT5USuF8",
+          "date": "2025-01-31"
+        }
+      ],
+      "episodeRange": [
+        1,
+        12
+      ]
+    },
+    {
+      "slug": "dandadan-2nd-season",
+      "title": "Dandadan 2nd Season",
+      "titleId": "DAN DA DAN Season 2",
+      "titleEnglish": "Dan Da Dan Season 2",
+      "altTitle": "Dandadan 2nd Season",
+      "titleJapanese": "ダンダダン 第2期",
+      "malQuery": "Dandadan 2nd Season",
+      "malId": 60543,
+      "malUrl": "https://myanimelist.net/anime/60543",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1721/149001l.jpg",
+      "rating": 8.36,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2025,
+      "season": "Summer",
+      "studio": "Science SARU",
+      "duration": "24 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Momo dan Okarun melanjutkan perburuan bola emas yang hilang sambil menghadapi yokai dan alien yang semakin berbahaya. Musim kedua membawa mereka ke rumah berhantu dan musuh yang jauh lebih kuat.",
+      "playlistId": "PLPanbgyToztbzIUgfv2T07P0LUrQ7fhw0",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztbzIUgfv2T07P0LUrQ7fhw0",
+      "episodes": [
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "aIUQ6K5QL5Y",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "7xxr0yFaK80",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "PBM12zmkc4g",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "6hj5N2Z1-ok",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "SGDUINFkbJ8",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "2BZlh3gyvQw",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "6RF9LTCb4C4",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "XhprxBEFQrE",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "DLi6VsEu0EE",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "xOXZrUjv4MU",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "YoYGHzQWMzs",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "OQac3Fb9Hh4",
+          "date": "2025-10-16"
+        }
+      ],
+      "episodeRange": [
+        13,
+        24
+      ]
+    },
+    {
+      "slug": "sousou-no-frieren",
+      "title": "Sousou no Frieren",
+      "titleId": "Frieren: Beyond Journey's End",
+      "titleEnglish": "Frieren: Beyond Journey's End",
+      "altTitle": "Frieren: Beyond Journey's End",
+      "titleJapanese": "葬送のフリーレン",
+      "malQuery": "Sousou no Frieren",
+      "malId": 52991,
+      "malUrl": "https://myanimelist.net/anime/52991",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg",
+      "rating": 9.24,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2023,
+      "season": "Fall",
+      "studio": "Madhouse",
+      "duration": "24 menit",
+      "source": "Manga",
+      "totalEpisodes": 28,
+      "genres": [
+        "Adventure",
+        "Award Winning",
+        "Drama",
+        "Fantasy",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Setelah mengalahkan Raja Iblis bersama party pahlawan, penyihir elf Frieren yang berumur panjang menyadari ia hampir tidak mengenal rekan-rekannya. Ia pun memulai perjalanan baru untuk memahami manusia dan kenangan yang tertinggal. Catatan: episode 1-4 tidak tersedia di playlist Muse.",
+      "playlistId": "PLPanbgyToztZ7OBDPkXwBuhPvgd5OBZ70",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZ7OBDPkXwBuhPvgd5OBZ70",
+      "episodes": [
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "jhe1b42Ldb0",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "NJhvPAAXess",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "dtysVLpYW-Q",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "iYpWZl-yp1k",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "HdJTjBwhgyo",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "bAEfaf-l3fw",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "jx9lFrW9x3M",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "_uLCEYaj8oc",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "VICsoybpo68",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "wzv6hCXPUKk",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "ZzmTRfy6JnA",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "FLQn9meOk6U",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "axUlmKAhKEA",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "JhdBHadQAlE",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "vIb66QlmPoM",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "9Y0XbcY6cIY",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "4ALLTU1Tv9M",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "l3fw4UntvjY",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "lqMmFp9497g",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "_Ze-4_nFE-g",
+          "date": null
+        },
+        {
+          "number": 25,
+          "title": "Episode 25",
+          "youtubeId": "ao0acMuEE34",
+          "date": null
+        },
+        {
+          "number": 26,
+          "title": "Episode 26",
+          "youtubeId": "C9Fctg5YvUk",
+          "date": null
+        },
+        {
+          "number": 27,
+          "title": "Episode 27",
+          "youtubeId": "6jAqU-qnBro",
+          "date": null
+        },
+        {
+          "number": 28,
+          "title": "Episode 28",
+          "youtubeId": "yWkl5iEny0Q",
+          "date": "2024-03-22"
+        }
+      ],
+      "episodeRange": [
+        5,
+        28
+      ]
+    },
+    {
+      "slug": "sousou-no-frieren-2nd-season",
+      "title": "Sousou no Frieren 2nd Season",
+      "titleId": "Frieren: Beyond Journey's End Season 2",
+      "titleEnglish": "Frieren: Beyond Journey's End Season 2",
+      "altTitle": "Frieren: Beyond Journey's End 2nd Season",
+      "titleJapanese": "葬送のフリーレン 第2期",
+      "malQuery": "Sousou no Frieren 2nd Season",
+      "malId": 59978,
+      "malUrl": "https://myanimelist.net/anime/59978",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1921/154528l.jpg",
+      "rating": 8.83,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2026,
+      "season": "Winter",
+      "studio": "Madhouse",
+      "duration": "24 menit",
+      "source": "Manga",
+      "totalEpisodes": 10,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Perjalanan Frieren, Fern, dan Stark menuju Ende berlanjut ke wilayah utara yang semakin berbahaya. Di musim kedua, mereka menghadapi iblis-iblis kuat dan kenangan masa lalu Frieren bersama Himmel.",
+      "playlistId": "PLPanbgyToztZ7OBDPkXwBuhPvgd5OBZ70",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZ7OBDPkXwBuhPvgd5OBZ70",
+      "episodes": [
+        {
+          "number": 29,
+          "title": "Episode 29",
+          "youtubeId": "6dFdM-wjFfo",
+          "date": null
+        },
+        {
+          "number": 30,
+          "title": "Episode 30",
+          "youtubeId": "SqG9jY10RcE",
+          "date": null
+        },
+        {
+          "number": 31,
+          "title": "Episode 31",
+          "youtubeId": "HH8yBqzxbms",
+          "date": null
+        },
+        {
+          "number": 32,
+          "title": "Episode 32",
+          "youtubeId": "W9eqpJ0KBHo",
+          "date": null
+        },
+        {
+          "number": 33,
+          "title": "Episode 33",
+          "youtubeId": "yUB6NqoqEHI",
+          "date": null
+        },
+        {
+          "number": 34,
+          "title": "Episode 34",
+          "youtubeId": "tVH06jQF6x8",
+          "date": null
+        },
+        {
+          "number": 35,
+          "title": "Episode 35",
+          "youtubeId": "5FAPcmaG5UU",
+          "date": null
+        },
+        {
+          "number": 36,
+          "title": "Episode 36",
+          "youtubeId": "jb6T4RzOugs",
+          "date": null
+        },
+        {
+          "number": 37,
+          "title": "Episode 37",
+          "youtubeId": "v0MFLi5l5mk",
+          "date": null
+        },
+        {
+          "number": 38,
+          "title": "Episode 38",
+          "youtubeId": "7mVjN2YGR60",
+          "date": "2026-03-27"
+        }
+      ],
+      "episodeRange": [
+        29,
+        38
+      ]
+    },
+    {
+      "slug": "spy-x-family",
+      "title": "Spy x Family",
+      "titleId": "SPY x FAMILY",
+      "titleEnglish": "Spy x Family",
+      "altTitle": "Spy x Family",
+      "titleJapanese": "SPY×FAMILY",
+      "malQuery": "Spy x Family",
+      "malId": 50265,
+      "malUrl": "https://myanimelist.net/anime/50265",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg",
+      "rating": 8.4,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2022,
+      "season": "Spring",
+      "studio": "Wit Studio",
+      "duration": "24 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Award Winning",
+        "Comedy",
+        "Childcare",
+        "Super Power",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Mata-mata Twilight harus membentuk keluarga palsu dalam seminggu demi sebuah misi. Ia mengadopsi Anya yang bisa membaca pikiran dan menikahi Yor yang ternyata pembunuh bayaran, tanpa ada yang tahu rahasia satu sama lain.",
+      "playlistId": "PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "ftYlLDRjh38",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "wOHVFHTYoSA",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "piq46ZRYSwk",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "dyBIJmbhINU",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "Ag03fRl0_qg",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "y__zYZx2Xok",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "xcyESTuawZg",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "2gTJc18NZLI",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "kCjxVtkSa20",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "KdCVoJcJiG4",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "w4QpayF4Oxc",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "Je4x1zHRd3o",
+          "date": "2023-09-09"
+        }
+      ],
+      "episodeRange": [
+        1,
+        12
+      ]
+    },
+    {
+      "slug": "spy-x-family-part-2",
+      "title": "Spy x Family Part 2",
+      "titleId": "SPY x FAMILY Part 2",
+      "titleEnglish": "Spy x Family Part 2",
+      "altTitle": "Spy x Family Part 2",
+      "titleJapanese": "SPY×FAMILY",
+      "malQuery": "Spy x Family Part 2",
+      "malId": 50602,
+      "malUrl": "https://myanimelist.net/anime/50602",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1111/127508l.jpg",
+      "rating": 8.19,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2022,
+      "season": "Fall",
+      "studio": "Wit Studio",
+      "duration": "24 menit",
+      "source": "Manga",
+      "totalEpisodes": 13,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Childcare",
+        "Super Power",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Keluarga Forger kedatangan anggota baru: anjing peramal masa depan bernama Bond. Anya berjuang di sekolah Eden, sementara Loid dan Yor menyeimbangkan kehidupan keluarga dan pekerjaan rahasia mereka.",
+      "playlistId": "PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "episodes": [
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "ot-3K6zMIPA",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "B2-LuYfdO0M",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "QLZg6nQ8FyY",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "6wLsHVVp03I",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "S-piiD1zCXQ",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "dBrJHm-uIiY",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "4wEQB7skCL4",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "abVv7fuyWss",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "v-qjx4agY1w",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "HvSQrEozjHo",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "VpdanByIKYo",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "-4mcMPnyzVI",
+          "date": null
+        },
+        {
+          "number": 25,
+          "title": "Episode 25",
+          "youtubeId": "XRAgMWZVGQU",
+          "date": "2024-05-14"
+        }
+      ],
+      "episodeRange": [
+        13,
+        25
+      ]
+    },
+    {
+      "slug": "spy-x-family-season-2",
+      "title": "Spy x Family Season 2",
+      "titleId": "SPY x FAMILY Season 2",
+      "titleEnglish": "Spy x Family Season 2",
+      "altTitle": "Spy x Family Season 2",
+      "titleJapanese": "SPY×FAMILY Season 2",
+      "malQuery": "Spy x Family Season 2",
+      "malId": 53887,
+      "malUrl": "https://myanimelist.net/anime/53887/Spy_x_Family_Season_2",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1506/138982l.jpg",
+      "rating": 8.05,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2023,
+      "season": "Fall",
+      "studio": "Wit Studio",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Childcare",
+        "Super Power",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Keluarga Forger berlibur naik kapal pesiar mewah, tetapi Yor mendapat misi pengawalan yang berbahaya di kapal yang sama. Kekacauan, aksi, dan momen keluarga hangat bercampur jadi satu.",
+      "playlistId": "PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "episodes": [
+        {
+          "number": 26,
+          "title": "Episode 26",
+          "youtubeId": "AzFxQoUL34U",
+          "date": null
+        },
+        {
+          "number": 27,
+          "title": "Episode 27",
+          "youtubeId": "q3sPcF7vkJI",
+          "date": null
+        },
+        {
+          "number": 28,
+          "title": "Episode 28",
+          "youtubeId": "sMiE4TC4trA",
+          "date": null
+        },
+        {
+          "number": 29,
+          "title": "Episode 29",
+          "youtubeId": "32Hf6mQjgtE",
+          "date": null
+        },
+        {
+          "number": 30,
+          "title": "Episode 30",
+          "youtubeId": "acrBzN-ic_c",
+          "date": null
+        },
+        {
+          "number": 31,
+          "title": "Episode 31",
+          "youtubeId": "4QH6TA7nwYM",
+          "date": null
+        },
+        {
+          "number": 32,
+          "title": "Episode 32",
+          "youtubeId": "usjF8Hz8gB8",
+          "date": null
+        },
+        {
+          "number": 33,
+          "title": "Episode 33",
+          "youtubeId": "-sI7XWR3N0w",
+          "date": null
+        },
+        {
+          "number": 34,
+          "title": "Episode 34",
+          "youtubeId": "DEW62kL4AyA",
+          "date": null
+        },
+        {
+          "number": 35,
+          "title": "Episode 35",
+          "youtubeId": "OyRt1CpAS6Q",
+          "date": null
+        },
+        {
+          "number": 36,
+          "title": "Episode 36",
+          "youtubeId": "cz4diLR-Flk",
+          "date": null
+        },
+        {
+          "number": 37,
+          "title": "Episode 37",
+          "youtubeId": "dB1HZYEl5FE",
+          "date": "2024-02-17"
+        }
+      ],
+      "episodeRange": [
+        26,
+        37
+      ]
+    },
+    {
+      "slug": "spy-x-family-season-3",
+      "title": "Spy x Family Season 3",
+      "titleId": "SPY x FAMILY Season 3",
+      "titleEnglish": "Spy x Family Season 3",
+      "altTitle": "Spy x Family Season 3",
+      "titleJapanese": "SPY×FAMILY Season 3",
+      "malQuery": "Spy x Family Season 3",
+      "malId": 59027,
+      "malUrl": "https://myanimelist.net/anime/59027/Spy_x_Family_Season_3",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1697/151793l.jpg",
+      "rating": 8.21,
+      "status": "Ongoing",
+      "type": "TV",
+      "year": 2025,
+      "season": "Fall",
+      "studio": "Wit Studio",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 13,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Childcare",
+        "Super Power",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": "Sabtu",
+      "scheduleTime": null,
+      "synopsis": "Musim ketiga keluarga Forger: masa lalu Loid sebagai mata-mata mulai terungkap, Anya menghadapi tantangan baru di sekolah, dan operasi Strix terus berjalan di tengah ancaman yang semakin dekat.",
+      "playlistId": "PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztb80QTMjJJ_QwDJMIFKttS9",
+      "episodes": [
+        {
+          "number": 38,
+          "title": "Episode 38",
+          "youtubeId": "EHnFAt4uJ88",
+          "date": null
+        },
+        {
+          "number": 39,
+          "title": "Episode 39",
+          "youtubeId": "UkMPBfhnIJA",
+          "date": null
+        },
+        {
+          "number": 40,
+          "title": "Episode 40",
+          "youtubeId": "ytPwtFGKViQ",
+          "date": null
+        },
+        {
+          "number": 41,
+          "title": "Episode 41",
+          "youtubeId": "hRLm45C1EM4",
+          "date": null
+        },
+        {
+          "number": 42,
+          "title": "Episode 42",
+          "youtubeId": "uRpgJZaeP4A",
+          "date": null
+        },
+        {
+          "number": 43,
+          "title": "Episode 43",
+          "youtubeId": "Ycs9ql0tzno",
+          "date": null
+        },
+        {
+          "number": 44,
+          "title": "Episode 44",
+          "youtubeId": "KWceiBOWf8Y",
+          "date": null
+        },
+        {
+          "number": 45,
+          "title": "Episode 45",
+          "youtubeId": "x8PyP4ySNEg",
+          "date": null
+        },
+        {
+          "number": 46,
+          "title": "Episode 46",
+          "youtubeId": "8zj1U7003Lk",
+          "date": "2026-02-28"
+        }
+      ],
+      "episodeRange": [
+        38,
+        50
+      ]
+    },
+    {
+      "slug": "re-zero-kara-hajimeru-isekai-seikatsu-3rd-season",
+      "title": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
+      "titleId": "Re:ZERO -Starting Life in Another World- Season 3",
+      "titleEnglish": "Re:ZERO -Starting Life in Another World- Season 3",
+      "altTitle": "Re:Zero Season 3",
+      "titleJapanese": "Re:ゼロから始める異世界生活 3rd season",
+      "malQuery": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
+      "malId": 54857,
+      "malUrl": "https://myanimelist.net/anime/54857/Re_Zero_kara_Hajimeru_Isekai_Seikatsu_3rd_Season",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1706/144725l.jpg",
+      "rating": 8.41,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2024,
+      "season": "Fall",
+      "studio": "White Fox",
+      "duration": "28 menit",
+      "source": "Light novel",
+      "totalEpisodes": 16,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Suspense",
+        "Isekai",
+        "Psychological",
+        "Time Travel"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Subaru dan Emilia diundang ke kota air Priestella, tetapi kota itu diserang oleh para Uskup Agung Dosa Besar. Subaru harus mengulang kematian berkali-kali untuk menyelamatkan semua orang.",
+      "playlistId": "PLPanbgyToztZpP3zanOqFo20ky85-q1Yp",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZpP3zanOqFo20ky85-q1Yp",
+      "episodes": [
+        {
+          "number": 51,
+          "title": "Episode 51",
+          "youtubeId": "PcWPyZ7J3XU",
+          "date": null
+        },
+        {
+          "number": 52,
+          "title": "Episode 52",
+          "youtubeId": "6-Ee_-7Rhek",
+          "date": null
+        },
+        {
+          "number": 53,
+          "title": "Episode 53",
+          "youtubeId": "MA4eYm3veU4",
+          "date": null
+        },
+        {
+          "number": 54,
+          "title": "Episode 54",
+          "youtubeId": "KjHu25n3Bss",
+          "date": null
+        },
+        {
+          "number": 55,
+          "title": "Episode 55",
+          "youtubeId": "brSuWPXnpLs",
+          "date": null
+        },
+        {
+          "number": 56,
+          "title": "Episode 56",
+          "youtubeId": "yU7FIfr6LGY",
+          "date": null
+        },
+        {
+          "number": 57,
+          "title": "Episode 57",
+          "youtubeId": "oPXJ4BY1Il0",
+          "date": null
+        },
+        {
+          "number": 58,
+          "title": "Episode 58",
+          "youtubeId": "IfwlFXp11ew",
+          "date": null
+        },
+        {
+          "number": 59,
+          "title": "Episode 59",
+          "youtubeId": "-zhvL2rxCYM",
+          "date": null
+        },
+        {
+          "number": 60,
+          "title": "Episode 60",
+          "youtubeId": "xNwStj-IYV8",
+          "date": null
+        },
+        {
+          "number": 61,
+          "title": "Episode 61",
+          "youtubeId": "Ue9f-BsShE4",
+          "date": null
+        },
+        {
+          "number": 62,
+          "title": "Episode 62",
+          "youtubeId": "2BKZA4QelOM",
+          "date": null
+        },
+        {
+          "number": 63,
+          "title": "Episode 63",
+          "youtubeId": "sAeQWRaBX98",
+          "date": null
+        },
+        {
+          "number": 64,
+          "title": "Episode 64",
+          "youtubeId": "NM_s_veDZxQ",
+          "date": null
+        },
+        {
+          "number": 65,
+          "title": "Episode 65",
+          "youtubeId": "OyDdehEpT0U",
+          "date": null
+        },
+        {
+          "number": 66,
+          "title": "Episode 66",
+          "youtubeId": "U6kutRLY7Gc",
+          "date": "2025-03-26"
+        }
+      ],
+      "episodeRange": [
+        51,
+        66
+      ]
+    },
+    {
+      "slug": "re-zero-kara-hajimeru-isekai-seikatsu-4th-season",
+      "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+      "titleId": "Re:ZERO -Starting Life in Another World- Season 4",
+      "titleEnglish": "Re:ZERO -Starting Life in Another World- Season 4",
+      "altTitle": "Re:Zero Season 4",
+      "titleJapanese": "Re:ゼロから始める異世界生活 4th season",
+      "malQuery": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+      "malId": 61316,
+      "malUrl": "https://myanimelist.net/anime/61316/Re_Zero_kara_Hajimeru_Isekai_Seikatsu_4th_Season",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1540/155824l.jpg",
+      "rating": 9.04,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2026,
+      "season": "Spring",
+      "studio": "White Fox",
+      "duration": "25 menit",
+      "source": "Light novel",
+      "totalEpisodes": 19,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Suspense",
+        "Isekai",
+        "Psychological",
+        "Time Travel"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Setelah pertempuran Priestella, Subaru dan kawan-kawan menuju Menara Pengawas Pleiades di gurun pasir untuk mencari cara menyembuhkan korban serangan Uskup Agung. Ujian di menara itu menguji ingatan dan tekad mereka.",
+      "playlistId": "PLPanbgyToztb0iW-DI48ODtCrlyl42Qoa",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztb0iW-DI48ODtCrlyl42Qoa",
+      "episodes": [
+        {
+          "number": 67,
+          "title": "Episode 67",
+          "youtubeId": "4Oil09A7iQQ",
+          "date": null
+        },
+        {
+          "number": 68,
+          "title": "Episode 68",
+          "youtubeId": "0AxB4ZprdrI",
+          "date": null
+        },
+        {
+          "number": 69,
+          "title": "Episode 69",
+          "youtubeId": "BcbH-99F1-Q",
+          "date": null
+        },
+        {
+          "number": 70,
+          "title": "Episode 70",
+          "youtubeId": "520DLcUx3Gw",
+          "date": null
+        },
+        {
+          "number": 71,
+          "title": "Episode 71",
+          "youtubeId": "oTytwmPrD0M",
+          "date": null
+        },
+        {
+          "number": 72,
+          "title": "Episode 72",
+          "youtubeId": "BCc3N3QAlU4",
+          "date": null
+        },
+        {
+          "number": 73,
+          "title": "Episode 73",
+          "youtubeId": "WbA6Vpa6_Lk",
+          "date": null
+        },
+        {
+          "number": 74,
+          "title": "Episode 74",
+          "youtubeId": "QTp8wC1Py64",
+          "date": null
+        },
+        {
+          "number": 75,
+          "title": "Episode 75",
+          "youtubeId": "sLBh2qTu3YM",
+          "date": null
+        },
+        {
+          "number": 76,
+          "title": "Episode 76",
+          "youtubeId": "2_oJzJWogXc",
+          "date": null
+        },
+        {
+          "number": 77,
+          "title": "Episode 77",
+          "youtubeId": "3GghFSoVt8M",
+          "date": null
+        },
+        {
+          "number": 78,
+          "title": "Episode 78",
+          "youtubeId": "hRUaxd1pGO0",
+          "date": null
+        },
+        {
+          "number": 79,
+          "title": "Episode 79",
+          "youtubeId": "vNTfVkBRKEw",
+          "date": null
+        },
+        {
+          "number": 80,
+          "title": "Episode 80",
+          "youtubeId": "40IvCoVqjgk",
+          "date": null
+        },
+        {
+          "number": 81,
+          "title": "Episode 81",
+          "youtubeId": "ZViNt1d2OHo",
+          "date": null
+        },
+        {
+          "number": 82,
+          "title": "Episode 82",
+          "youtubeId": "rp_MNxIyY7U",
+          "date": null
+        },
+        {
+          "number": 83,
+          "title": "Episode 83",
+          "youtubeId": "7HYOZO6v1YE",
+          "date": null
+        },
+        {
+          "number": 84,
+          "title": "Episode 84",
+          "youtubeId": "Ta-F51-FNhE",
+          "date": null
+        },
+        {
+          "number": 85,
+          "title": "Episode 85",
+          "youtubeId": "VMwvRKZp0_M",
+          "date": "2026-10-14"
+        }
+      ],
+      "episodeRange": [
+        67,
+        85
+      ]
+    },
+    {
+      "slug": "mairimashita-iruma-kun-4th-season",
+      "title": "Mairimashita! Iruma-kun 4th Season",
+      "titleId": "Welcome to Demon School! Iruma-kun Season 4",
+      "titleEnglish": "Welcome to Demon School! Iruma-kun Season 4",
+      "altTitle": "Welcome to Demon School! Iruma-kun Season 4",
+      "titleJapanese": "魔入りました！入間くん 第4シリーズ",
+      "malQuery": "Mairimashita! Iruma-kun 4th Season",
+      "malId": 60310,
+      "malUrl": "https://myanimelist.net/anime/60310",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1434/154048l.jpg",
+      "rating": 8.08,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2026,
+      "season": "Spring",
+      "studio": "Bandai Namco Pictures",
+      "duration": "25 menit",
+      "source": "Manga",
+      "totalEpisodes": 24,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "School",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Iruma, manusia yang diadopsi iblis dan bersekolah di sekolah iblis, melanjutkan kehidupan sekolahnya yang penuh ujian aneh dan teman-teman unik. Musim keempat membawanya ke tantangan yang lebih besar bersama kelas abnormal.",
+      "playlistId": "PLPanbgyToztbsmc1HPxlCK3oQIafoNBgv",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztbsmc1HPxlCK3oQIafoNBgv",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "w6nMD7UMzxw",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "7rsEmrc2DDE",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "_335J4v9P2Y",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "Z8001euhsAg",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "zYQzEYC_M3I",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "D9LAxzXnQLY",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "3Xv-S866XRs",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "Xqny9X_PHgA",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "rLV204aLids",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "ICDKqb6-YsE",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "du6MgDqA2pk",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "IGjNzlaIwhc",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "MYTaJeaBoOM",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "EBtmIcdKJg0",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "eqQApKJN1V0",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "STHsVGFiUco",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "_tyNEbQdFkI",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "YNa25zYP0fw",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "dMm_fje9LB4",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "PbuXfjclzP8",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "guWQSWA9xt4",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "i9hnNiVx-8k",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "gNZixQS5yCs",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "P0QPo2NwJ0w",
+          "date": "2026-09-26"
+        }
+      ]
+    },
+    {
+      "slug": "tondemo-skill-de-isekai-hourou-meshi",
+      "title": "Tondemo Skill de Isekai Hourou Meshi",
+      "titleId": "Mengembara dan Memasak di Dunia Lain dengan Skill yang Absurd",
+      "titleEnglish": "Campfire Cooking in Another World with My Absurd Skill",
+      "altTitle": "Campfire Cooking in Another World with My Absurd Skill",
+      "titleJapanese": "とんでもスキルで異世界放浪メシ",
+      "malQuery": "Tondemo Skill de Isekai Hourou Meshi",
+      "malId": 53446,
+      "malUrl": "https://myanimelist.net/anime/53446/Tondemo_Skill_de_Isekai_Hourou_Meshi",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1661/131889l.jpg",
+      "rating": 7.63,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2023,
+      "season": "Winter",
+      "studio": "MAPPA",
+      "duration": "23 menit",
+      "source": "Light novel",
+      "totalEpisodes": 12,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Gourmet",
+        "Isekai"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Mukouda terpanggil ke dunia lain dengan skill belanja online yang terlihat tidak berguna. Ternyata makanan modern dari skill-nya membuat monster legendaris Fel ketagihan dan menjadi pengawalnya selama perjalanan kuliner di dunia fantasi.",
+      "playlistId": "PLPanbgyToztZmsgNPEL9XHwb0ilTs5ljv",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZmsgNPEL9XHwb0ilTs5ljv",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "0xNH5gMaa0U",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "McUhujU8QzQ",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "cL3tT8BReJY",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "DYs9WDR7xPo",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "Hu82WCIt6BA",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "p64AOHR1soU",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "QscGNEgdK38",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "eldIMp1Mq5E",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "94O5c_jO5sg",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "04Pd6KhpLXY",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "16uvCxicO4k",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "72CoKkSJJoQ",
+          "date": "2023-03-28"
+        }
+      ],
+      "episodeRange": [
+        1,
+        12
+      ]
+    },
+    {
+      "slug": "tondemo-skill-de-isekai-hourou-meshi-2",
+      "title": "Tondemo Skill de Isekai Hourou Meshi 2",
+      "titleId": "Mengembara dan Memasak di Dunia Lain dengan Skill yang Absurd Season 2",
+      "titleEnglish": "Campfire Cooking in Another World with My Absurd Skill Season 2",
+      "altTitle": "Campfire Cooking in Another World Season 2",
+      "titleJapanese": "とんでもスキルで異世界放浪メシ2",
+      "malQuery": "Tondemo Skill de Isekai Hourou Meshi 2",
+      "malId": 57025,
+      "malUrl": "https://myanimelist.net/anime/57025/Tondemo_Skill_de_Isekai_Hourou_Meshi_2",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1206/151772l.jpg",
+      "rating": 7.66,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2025,
+      "season": "Fall",
+      "studio": "MAPPA",
+      "duration": "23 menit",
+      "source": "Light novel",
+      "totalEpisodes": 12,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Gourmet",
+        "Isekai"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Perjalanan Mukouda bersama Fel dan Sui berlanjut ke kota-kota baru dengan hidangan yang semakin menggoda. Skill belanja online-nya terus menarik perhatian monster, dewa, dan petualang di mana pun ia singgah.",
+      "playlistId": "PLPanbgyToztZmsgNPEL9XHwb0ilTs5ljv",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZmsgNPEL9XHwb0ilTs5ljv",
+      "episodes": [
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "vX-e-k_HEyY",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "-abZz5ILxzc",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "vah5hpTf7pc",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "_eynIDdvGMo",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "M5ErlOjZOM4",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "ZazXcQWiip8",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "8T24xsgHvMg",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "2NK-Q2vuPzM",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "NiaIyGX5liU",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "ciDcysHgf9U",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "OtSvgyxco_4",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "X9KRy3PYTU4",
+          "date": "2025-12-23"
+        }
+      ],
+      "episodeRange": [
+        13,
+        24
+      ]
+    },
+    {
+      "slug": "hunter-x-hunter-2011",
+      "title": "Hunter x Hunter (2011)",
+      "titleId": "Hunter x Hunter",
+      "titleEnglish": "Hunter x Hunter",
+      "altTitle": "Hunter x Hunter (2011)",
+      "titleJapanese": "HUNTER×HUNTER（ハンター×ハンター）",
+      "malQuery": "Hunter x Hunter (2011)",
+      "malId": 11061,
+      "malUrl": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg",
+      "rating": 9.03,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2011,
+      "season": "Fall",
+      "studio": "Madhouse",
+      "duration": "23 menit",
+      "source": "Manga",
+      "totalEpisodes": 148,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Shounen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Gon Freecss meninggalkan pulau asalnya untuk menjadi Hunter dan menemukan ayahnya yang legendaris. Bersama Killua, Kurapika, dan Leorio, ia menghadapi ujian Hunter, arena pertarungan, hingga ancaman semut chimera.",
+      "playlistId": "PLPanbgyToztYQo4C8qRLt4cN_MEjp-lRp",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztYQo4C8qRLt4cN_MEjp-lRp",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "s_Lo5yABSYU",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "txtbiQt87dA",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "Gz6qNuq-si8",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "KdsiFaPpzPs",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "EVtfheNuhuY",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "Znxv_bCMVos",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "MG29DuBITSY",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "Rmid2VrYJv4",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "T4r8RxWGNdI",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "szNAyq5ilgc",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "KWAxg0HTxbQ",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "Or1_RGAYh4M",
+          "date": null
+        },
+        {
+          "number": 13,
+          "title": "Episode 13",
+          "youtubeId": "hwXW2jNFLGc",
+          "date": null
+        },
+        {
+          "number": 14,
+          "title": "Episode 14",
+          "youtubeId": "u_j5Flcep9s",
+          "date": null
+        },
+        {
+          "number": 15,
+          "title": "Episode 15",
+          "youtubeId": "-vyWAdk5f38",
+          "date": null
+        },
+        {
+          "number": 16,
+          "title": "Episode 16",
+          "youtubeId": "5z_MWGaZVB8",
+          "date": null
+        },
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "youtubeId": "rgB4jg1QjKk",
+          "date": null
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "youtubeId": "v-9GUWZP2No",
+          "date": null
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "youtubeId": "SvJrHOb1A6o",
+          "date": null
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "youtubeId": "4_rb8TD160o",
+          "date": null
+        },
+        {
+          "number": 21,
+          "title": "Episode 21",
+          "youtubeId": "NWBbd7ZC860",
+          "date": null
+        },
+        {
+          "number": 22,
+          "title": "Episode 22",
+          "youtubeId": "diqayssdI74",
+          "date": null
+        },
+        {
+          "number": 23,
+          "title": "Episode 23",
+          "youtubeId": "kZFk3Y-_arA",
+          "date": null
+        },
+        {
+          "number": 24,
+          "title": "Episode 24",
+          "youtubeId": "St9emaFhOyQ",
+          "date": null
+        },
+        {
+          "number": 25,
+          "title": "Episode 25",
+          "youtubeId": "RJHwddmDg4o",
+          "date": null
+        },
+        {
+          "number": 26,
+          "title": "Episode 26",
+          "youtubeId": "7ZITaSKBDlM",
+          "date": null
+        },
+        {
+          "number": 27,
+          "title": "Episode 27",
+          "youtubeId": "0ZQr6wUyvSk",
+          "date": null
+        },
+        {
+          "number": 28,
+          "title": "Episode 28",
+          "youtubeId": "MgP_-T-tnxI",
+          "date": null
+        },
+        {
+          "number": 29,
+          "title": "Episode 29",
+          "youtubeId": "yVEWCFxi5Jg",
+          "date": null
+        },
+        {
+          "number": 30,
+          "title": "Episode 30",
+          "youtubeId": "5glpGaEEJKg",
+          "date": null
+        },
+        {
+          "number": 31,
+          "title": "Episode 31",
+          "youtubeId": "QaQGsp3BMvA",
+          "date": null
+        },
+        {
+          "number": 32,
+          "title": "Episode 32",
+          "youtubeId": "Z4R_bxEw8k0",
+          "date": null
+        },
+        {
+          "number": 33,
+          "title": "Episode 33",
+          "youtubeId": "lNsWBZmM5r4",
+          "date": null
+        },
+        {
+          "number": 34,
+          "title": "Episode 34",
+          "youtubeId": "4BDxSdLMhAw",
+          "date": null
+        },
+        {
+          "number": 35,
+          "title": "Episode 35",
+          "youtubeId": "fqHI2GaJG6I",
+          "date": null
+        },
+        {
+          "number": 36,
+          "title": "Episode 36",
+          "youtubeId": "psico9-38QY",
+          "date": null
+        },
+        {
+          "number": 37,
+          "title": "Episode 37",
+          "youtubeId": "xq0irWFF6yw",
+          "date": null
+        },
+        {
+          "number": 38,
+          "title": "Episode 38",
+          "youtubeId": "Q0MLcN6Jw9A",
+          "date": null
+        },
+        {
+          "number": 39,
+          "title": "Episode 39",
+          "youtubeId": "Z7xyleoKt7I",
+          "date": null
+        },
+        {
+          "number": 40,
+          "title": "Episode 40",
+          "youtubeId": "bgrH6PU4WPY",
+          "date": null
+        },
+        {
+          "number": 41,
+          "title": "Episode 41",
+          "youtubeId": "aq-mCvnutqM",
+          "date": null
+        },
+        {
+          "number": 42,
+          "title": "Episode 42",
+          "youtubeId": "YXJsB5yMwwI",
+          "date": null
+        },
+        {
+          "number": 43,
+          "title": "Episode 43",
+          "youtubeId": "35MbAmto_mI",
+          "date": null
+        },
+        {
+          "number": 44,
+          "title": "Episode 44",
+          "youtubeId": "CJQZQYt_FJ4",
+          "date": null
+        },
+        {
+          "number": 45,
+          "title": "Episode 45",
+          "youtubeId": "ESgCN5WRzDc",
+          "date": null
+        },
+        {
+          "number": 46,
+          "title": "Episode 46",
+          "youtubeId": "twkOwfjmCb4",
+          "date": null
+        },
+        {
+          "number": 47,
+          "title": "Episode 47",
+          "youtubeId": "RTR2H20_wIs",
+          "date": null
+        },
+        {
+          "number": 48,
+          "title": "Episode 48",
+          "youtubeId": "MYQYE8dvY28",
+          "date": null
+        },
+        {
+          "number": 49,
+          "title": "Episode 49",
+          "youtubeId": "DXfo7LUyM3w",
+          "date": null
+        },
+        {
+          "number": 50,
+          "title": "Episode 50",
+          "youtubeId": "f9aR0UMcTEc",
+          "date": null
+        },
+        {
+          "number": 51,
+          "title": "Episode 51",
+          "youtubeId": "YedrmVjDW3U",
+          "date": null
+        },
+        {
+          "number": 52,
+          "title": "Episode 52",
+          "youtubeId": "hB0jIsVfaP4",
+          "date": null
+        },
+        {
+          "number": 53,
+          "title": "Episode 53",
+          "youtubeId": "xYQjcMvKpxg",
+          "date": null
+        },
+        {
+          "number": 54,
+          "title": "Episode 54",
+          "youtubeId": "j21hTtAKHHE",
+          "date": null
+        },
+        {
+          "number": 55,
+          "title": "Episode 55",
+          "youtubeId": "mxnbVBMZYpg",
+          "date": null
+        },
+        {
+          "number": 56,
+          "title": "Episode 56",
+          "youtubeId": "8Fe3TuWFifw",
+          "date": null
+        },
+        {
+          "number": 57,
+          "title": "Episode 57",
+          "youtubeId": "mr-DRqB0TnY",
+          "date": null
+        },
+        {
+          "number": 58,
+          "title": "Episode 58",
+          "youtubeId": "9esfpIiftHs",
+          "date": null
+        },
+        {
+          "number": 59,
+          "title": "Episode 59",
+          "youtubeId": "9fXo31r4nG8",
+          "date": null
+        },
+        {
+          "number": 60,
+          "title": "Episode 60",
+          "youtubeId": "ORjPQGVtojw",
+          "date": null
+        },
+        {
+          "number": 61,
+          "title": "Episode 61",
+          "youtubeId": "OQzVNYlYaLM",
+          "date": null
+        },
+        {
+          "number": 62,
+          "title": "Episode 62",
+          "youtubeId": "6ilbhmuwJik",
+          "date": null
+        },
+        {
+          "number": 63,
+          "title": "Episode 63",
+          "youtubeId": "8rrnElxVFKw",
+          "date": null
+        },
+        {
+          "number": 64,
+          "title": "Episode 64",
+          "youtubeId": "mGHPd-eZRKg",
+          "date": null
+        },
+        {
+          "number": 65,
+          "title": "Episode 65",
+          "youtubeId": "lnsTxPdpyPw",
+          "date": null
+        },
+        {
+          "number": 66,
+          "title": "Episode 66",
+          "youtubeId": "98g4B7F3h0o",
+          "date": null
+        },
+        {
+          "number": 67,
+          "title": "Episode 67",
+          "youtubeId": "mieEbkhKM5Y",
+          "date": null
+        },
+        {
+          "number": 68,
+          "title": "Episode 68",
+          "youtubeId": "dS_1LLjf3pk",
+          "date": null
+        },
+        {
+          "number": 69,
+          "title": "Episode 69",
+          "youtubeId": "mcoERob0a1U",
+          "date": null
+        },
+        {
+          "number": 70,
+          "title": "Episode 70",
+          "youtubeId": "to6S-CnJe3o",
+          "date": null
+        },
+        {
+          "number": 71,
+          "title": "Episode 71",
+          "youtubeId": "NvHapL86NUI",
+          "date": null
+        },
+        {
+          "number": 72,
+          "title": "Episode 72",
+          "youtubeId": "6o6riBZXh_o",
+          "date": null
+        },
+        {
+          "number": 73,
+          "title": "Episode 73",
+          "youtubeId": "fLdEhTP3QF4",
+          "date": null
+        },
+        {
+          "number": 74,
+          "title": "Episode 74",
+          "youtubeId": "Jg5ozpv2VbI",
+          "date": null
+        },
+        {
+          "number": 75,
+          "title": "Episode 75",
+          "youtubeId": "d9vFOMthUr4",
+          "date": null
+        },
+        {
+          "number": 76,
+          "title": "Episode 76",
+          "youtubeId": "UCUOWmd9984",
+          "date": null
+        },
+        {
+          "number": 77,
+          "title": "Episode 77",
+          "youtubeId": "wFiYQSLBUZQ",
+          "date": null
+        },
+        {
+          "number": 78,
+          "title": "Episode 78",
+          "youtubeId": "DXWYixV5C5o",
+          "date": null
+        },
+        {
+          "number": 79,
+          "title": "Episode 79",
+          "youtubeId": "nwotwp_AxoA",
+          "date": null
+        },
+        {
+          "number": 80,
+          "title": "Episode 80",
+          "youtubeId": "I2NZWG4fkjc",
+          "date": null
+        },
+        {
+          "number": 81,
+          "title": "Episode 81",
+          "youtubeId": "7ArAIHfeO5o",
+          "date": null
+        },
+        {
+          "number": 82,
+          "title": "Episode 82",
+          "youtubeId": "gc2K4wCmMV0",
+          "date": null
+        },
+        {
+          "number": 83,
+          "title": "Episode 83",
+          "youtubeId": "Ja7q5b0vnoQ",
+          "date": null
+        },
+        {
+          "number": 84,
+          "title": "Episode 84",
+          "youtubeId": "A_v2dzXjh80",
+          "date": null
+        },
+        {
+          "number": 85,
+          "title": "Episode 85",
+          "youtubeId": "czzQnfpWDMc",
+          "date": null
+        },
+        {
+          "number": 86,
+          "title": "Episode 86",
+          "youtubeId": "VC5W3RqfOpk",
+          "date": null
+        },
+        {
+          "number": 87,
+          "title": "Episode 87",
+          "youtubeId": "oCCzVNpfLag",
+          "date": null
+        },
+        {
+          "number": 88,
+          "title": "Episode 88",
+          "youtubeId": "fYcPQISXKe0",
+          "date": null
+        },
+        {
+          "number": 89,
+          "title": "Episode 89",
+          "youtubeId": "rzmmAT7TTq0",
+          "date": null
+        },
+        {
+          "number": 90,
+          "title": "Episode 90",
+          "youtubeId": "vbgWdUNYplM",
+          "date": null
+        },
+        {
+          "number": 91,
+          "title": "Episode 91",
+          "youtubeId": "5Upm4OZEd4o",
+          "date": null
+        },
+        {
+          "number": 92,
+          "title": "Episode 92",
+          "youtubeId": "OZuEYefSBEI",
+          "date": null
+        },
+        {
+          "number": 93,
+          "title": "Episode 93",
+          "youtubeId": "vexBjOc-tio",
+          "date": null
+        },
+        {
+          "number": 94,
+          "title": "Episode 94",
+          "youtubeId": "5mbMqJkDA0U",
+          "date": null
+        },
+        {
+          "number": 95,
+          "title": "Episode 95",
+          "youtubeId": "k3cZAf5yd_Y",
+          "date": null
+        },
+        {
+          "number": 96,
+          "title": "Episode 96",
+          "youtubeId": "os_uEtP7I30",
+          "date": null
+        },
+        {
+          "number": 97,
+          "title": "Episode 97",
+          "youtubeId": "r1vkPAoDm6A",
+          "date": null
+        },
+        {
+          "number": 98,
+          "title": "Episode 98",
+          "youtubeId": "W0z5msZhuCo",
+          "date": null
+        },
+        {
+          "number": 99,
+          "title": "Episode 99",
+          "youtubeId": "ISuBIKXvEyw",
+          "date": null
+        },
+        {
+          "number": 100,
+          "title": "Episode 100",
+          "youtubeId": "kms1hYBYGd8",
+          "date": null
+        },
+        {
+          "number": 101,
+          "title": "Episode 101",
+          "youtubeId": "eYdqSyJ9r9c",
+          "date": null
+        },
+        {
+          "number": 102,
+          "title": "Episode 102",
+          "youtubeId": "o2KJ6DRfXSg",
+          "date": null
+        },
+        {
+          "number": 103,
+          "title": "Episode 103",
+          "youtubeId": "tnRzXZeOlBY",
+          "date": null
+        },
+        {
+          "number": 104,
+          "title": "Episode 104",
+          "youtubeId": "0JCqfW3mwIA",
+          "date": null
+        },
+        {
+          "number": 105,
+          "title": "Episode 105",
+          "youtubeId": "wR_JGj3GUxw",
+          "date": null
+        },
+        {
+          "number": 106,
+          "title": "Episode 106",
+          "youtubeId": "D9vVEHtINks",
+          "date": null
+        },
+        {
+          "number": 107,
+          "title": "Episode 107",
+          "youtubeId": "LKqx80MsXCE",
+          "date": null
+        },
+        {
+          "number": 108,
+          "title": "Episode 108",
+          "youtubeId": "_jJjf0GkdyU",
+          "date": null
+        },
+        {
+          "number": 109,
+          "title": "Episode 109",
+          "youtubeId": "X_vSYEjv_cc",
+          "date": null
+        },
+        {
+          "number": 110,
+          "title": "Episode 110",
+          "youtubeId": "1lJSsFRNeIk",
+          "date": null
+        },
+        {
+          "number": 111,
+          "title": "Episode 111",
+          "youtubeId": "5ut80rpvKrA",
+          "date": null
+        },
+        {
+          "number": 112,
+          "title": "Episode 112",
+          "youtubeId": "j76NWfevMZI",
+          "date": null
+        },
+        {
+          "number": 113,
+          "title": "Episode 113",
+          "youtubeId": "KlCMOlqhd88",
+          "date": null
+        },
+        {
+          "number": 114,
+          "title": "Episode 114",
+          "youtubeId": "RvCIk5Iuavs",
+          "date": null
+        },
+        {
+          "number": 115,
+          "title": "Episode 115",
+          "youtubeId": "d-9WsYw6oaI",
+          "date": null
+        },
+        {
+          "number": 116,
+          "title": "Episode 116",
+          "youtubeId": "kujISY7-lJY",
+          "date": null
+        },
+        {
+          "number": 117,
+          "title": "Episode 117",
+          "youtubeId": "omQ_h7afluo",
+          "date": null
+        },
+        {
+          "number": 118,
+          "title": "Episode 118",
+          "youtubeId": "Fh6E0AgULn0",
+          "date": null
+        },
+        {
+          "number": 119,
+          "title": "Episode 119",
+          "youtubeId": "x79zO68Gfm4",
+          "date": null
+        },
+        {
+          "number": 120,
+          "title": "Episode 120",
+          "youtubeId": "pCDot0PBBpA",
+          "date": null
+        },
+        {
+          "number": 121,
+          "title": "Episode 121",
+          "youtubeId": "I_LO7jF-mJM",
+          "date": null
+        },
+        {
+          "number": 122,
+          "title": "Episode 122",
+          "youtubeId": "MQ28-viJ0B0",
+          "date": null
+        },
+        {
+          "number": 123,
+          "title": "Episode 123",
+          "youtubeId": "AY4f66Uc0kE",
+          "date": null
+        },
+        {
+          "number": 124,
+          "title": "Episode 124",
+          "youtubeId": "tKTR7SS9I1I",
+          "date": null
+        },
+        {
+          "number": 125,
+          "title": "Episode 125",
+          "youtubeId": "-kwx2fzoL-A",
+          "date": null
+        },
+        {
+          "number": 126,
+          "title": "Episode 126",
+          "youtubeId": "SEZGPToInyY",
+          "date": null
+        },
+        {
+          "number": 127,
+          "title": "Episode 127",
+          "youtubeId": "VlixDQUe6ck",
+          "date": null
+        },
+        {
+          "number": 128,
+          "title": "Episode 128",
+          "youtubeId": "9-s0YfYWctU",
+          "date": null
+        },
+        {
+          "number": 129,
+          "title": "Episode 129",
+          "youtubeId": "j0xHfVI0HKo",
+          "date": null
+        },
+        {
+          "number": 130,
+          "title": "Episode 130",
+          "youtubeId": "DyzGJqh0yuA",
+          "date": null
+        },
+        {
+          "number": 131,
+          "title": "Episode 131",
+          "youtubeId": "UjI3j8QwDc8",
+          "date": null
+        },
+        {
+          "number": 132,
+          "title": "Episode 132",
+          "youtubeId": "N-nnMkovDYw",
+          "date": null
+        },
+        {
+          "number": 133,
+          "title": "Episode 133",
+          "youtubeId": "7jFcAWrqABw",
+          "date": null
+        },
+        {
+          "number": 134,
+          "title": "Episode 134",
+          "youtubeId": "rqiTS6tkD-0",
+          "date": null
+        },
+        {
+          "number": 135,
+          "title": "Episode 135",
+          "youtubeId": "Puhnxn7KxEc",
+          "date": null
+        },
+        {
+          "number": 136,
+          "title": "Episode 136",
+          "youtubeId": "6Ri41cRrWwE",
+          "date": null
+        },
+        {
+          "number": 137,
+          "title": "Episode 137",
+          "youtubeId": "thzMJ6HPFZA",
+          "date": null
+        },
+        {
+          "number": 138,
+          "title": "Episode 138",
+          "youtubeId": "wDmWBwFvGzM",
+          "date": null
+        },
+        {
+          "number": 139,
+          "title": "Episode 139",
+          "youtubeId": "VikzUbKrpTU",
+          "date": null
+        },
+        {
+          "number": 140,
+          "title": "Episode 140",
+          "youtubeId": "h3-5omr9ZTU",
+          "date": null
+        },
+        {
+          "number": 141,
+          "title": "Episode 141",
+          "youtubeId": "OPqWK4ou-UA",
+          "date": null
+        },
+        {
+          "number": 142,
+          "title": "Episode 142",
+          "youtubeId": "ucpiyry-tAM",
+          "date": null
+        },
+        {
+          "number": 143,
+          "title": "Episode 143",
+          "youtubeId": "MKW5nHy4-Q0",
+          "date": null
+        },
+        {
+          "number": 144,
+          "title": "Episode 144",
+          "youtubeId": "4VtkyAQ1RBE",
+          "date": null
+        },
+        {
+          "number": 145,
+          "title": "Episode 145",
+          "youtubeId": "fGmiuS-T3JE",
+          "date": null
+        },
+        {
+          "number": 146,
+          "title": "Episode 146",
+          "youtubeId": "ZgZwwH6PPA8",
+          "date": null
+        },
+        {
+          "number": 147,
+          "title": "Episode 147",
+          "youtubeId": "SjK_I68uuM4",
+          "date": null
+        },
+        {
+          "number": 148,
+          "title": "Episode 148",
+          "youtubeId": "NgzSJNl39O0",
+          "date": "2023-10-14"
+        }
+      ]
+    },
+    {
+      "slug": "itai-no-wa-iya-nanode-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu",
+      "title": "Itai no wa Iya nanode Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
+      "titleId": "Bofuri: Aku Tidak Ingin Terluka Jadi Seluruh Poin Status Kufokuskan ke Pertahanan",
+      "titleEnglish": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+      "altTitle": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+      "titleJapanese": "痛いのは嫌なので防御力に極振りしたいと思います。",
+      "malQuery": "Itai no wa Iya nanode Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
+      "malId": 38790,
+      "malUrl": "https://myanimelist.net/anime/38790/Itai_no_wa_Iya_nanode_Bougyoryoku_ni_Kyokufuri_Shitai_to_Omoimasu",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1579/113812l.jpg",
+      "rating": 7.49,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2020,
+      "season": "Winter",
+      "studio": "SILVER LINK.",
+      "duration": "23 menit",
+      "source": "Light novel",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Video Game"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Kaede, pemula di gim VRMMO NewWorld Online, memasukkan semua poin statusnya ke pertahanan karena tidak mau terluka. Hasilnya ia menjadi tank yang hampir tidak bisa dilukai dan tanpa sengaja mengacaukan keseimbangan gim.",
+      "playlistId": "PLPanbgyToztYqh289fPJ6RTCM7p_R39MX",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztYqh289fPJ6RTCM7p_R39MX",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "HMjoCu-f37M",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "1egkqg0TPwI",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "1zMeuzUR408",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "yLneF5hpI48",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "fMs49M_wlaE",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "PyIpZ-_aKXc",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "tachbxa_0Fc",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "uunkXZ2JaoI",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "Qo6eRZdGJrg",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "qAlph6smLbU",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "AvKj-DYn66I",
+          "date": null,
+          "embeddable": false
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "r9aSrOYcEOo",
+          "date": "2022-02-25",
+          "embeddable": false
+        }
+      ],
+      "episodeRange": [
+        1,
+        12
+      ]
+    },
+    {
+      "slug": "date-a-live-v",
+      "title": "Date A Live V",
+      "titleId": "Date A Live V",
+      "titleEnglish": "Date A Live V",
+      "altTitle": "Date A Live V",
+      "titleJapanese": "デート・ア・ライブⅤ",
+      "malQuery": "Date A Live V",
+      "malId": 52196,
+      "malUrl": "https://myanimelist.net/anime/52196/Date_A_Live_V",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1659/141438l.jpg",
+      "rating": 7.72,
+      "status": "Completed",
+      "type": "TV",
+      "year": 2024,
+      "season": "Spring",
+      "studio": "Geek Toys",
+      "duration": "23 menit",
+      "source": "Light novel",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi",
+        "Harem",
+        "School",
+        "Urban Fantasy"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Shidou harus menyegel kekuatan para Spirit dengan membuat mereka jatuh cinta padanya. Di musim kelima, pertarungan melawan DEM dan Mio, Spirit pertama, mencapai klimaks yang menentukan nasib dunia.",
+      "playlistId": "PLPanbgyToztZaugoWl1EsZA-GTScAga1i",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZaugoWl1EsZA-GTScAga1i",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 01",
+          "youtubeId": "6SWMj8cWBEo",
+          "date": null
+        },
+        {
+          "number": 2,
+          "title": "Episode 02",
+          "youtubeId": "gspIP55u1BA",
+          "date": null
+        },
+        {
+          "number": 3,
+          "title": "Episode 03",
+          "youtubeId": "txW-U3Q6MLE",
+          "date": null
+        },
+        {
+          "number": 4,
+          "title": "Episode 04",
+          "youtubeId": "MBtDYQ9FX10",
+          "date": null
+        },
+        {
+          "number": 5,
+          "title": "Episode 05",
+          "youtubeId": "GWHxlFgZu7k",
+          "date": null
+        },
+        {
+          "number": 6,
+          "title": "Episode 06",
+          "youtubeId": "6w9F5blxKBE",
+          "date": null
+        },
+        {
+          "number": 7,
+          "title": "Episode 07",
+          "youtubeId": "WK47M7N11vI",
+          "date": null
+        },
+        {
+          "number": 8,
+          "title": "Episode 08",
+          "youtubeId": "IIjsf_cFpNM",
+          "date": null
+        },
+        {
+          "number": 9,
+          "title": "Episode 09",
+          "youtubeId": "wBE1kbeqhGs",
+          "date": null
+        },
+        {
+          "number": 10,
+          "title": "Episode 10",
+          "youtubeId": "C_n8pK6Xy_E",
+          "date": null
+        },
+        {
+          "number": 11,
+          "title": "Episode 11",
+          "youtubeId": "4PudiPWZRTQ",
+          "date": null
+        },
+        {
+          "number": 12,
+          "title": "Episode 12",
+          "youtubeId": "ukfEuHBeDb8",
+          "date": "2024-06-26"
+        }
+      ]
+    },
+    {
+      "slug": "crayon-shin-chan-movie-08-arashi-wo-yobu-jungle",
+      "title": "Crayon Shin-chan Movie 08: Arashi wo Yobu Jungle",
+      "titleId": "Crayon Shinchan: The Storm Called The Jungle",
+      "titleEnglish": "Crayon Shin-chan the Movie: The Storm Called the Jungle",
+      "altTitle": "Crayon Shin-chan the Movie: The Storm Called the Jungle",
+      "titleJapanese": "映画 クレヨンしんちゃん 嵐を呼ぶジャングル",
+      "malQuery": "Crayon Shin-chan Movie 08: Arashi wo Yobu Jungle",
+      "malId": 8362,
+      "malUrl": "https://myanimelist.net/anime/8362",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/13/22024l.jpg",
+      "rating": 7.45,
+      "status": "Completed",
+      "type": "Movie",
+      "year": 2000,
+      "season": "Spring",
+      "studio": "Shin-Ei Animation",
+      "duration": "1 jam 28 menit",
+      "source": "Manga",
+      "totalEpisodes": 1,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Seinen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Keluarga Nohara dan rombongan Kasukabe berlayar dengan kapal pesiar mewah, tetapi kapal itu dibajak oleh kawanan monyet dan para orang dewasa diculik. Shinchan dan kawan-kawan harus menyelamatkan mereka di pulau terpencil.",
+      "playlistId": "PLPanbgyToztZUjAOu0zwrJLh1SKJuYvoc",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZUjAOu0zwrJLh1SKJuYvoc",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Movie",
+          "youtubeId": "QNy4EutIWpU",
+          "date": "2024-12-31"
+        }
+      ]
+    },
+    {
+      "slug": "crayon-shin-chan-movie-09-arashi-wo-yobu-mouretsu-otona-teikoku-no-gyakushuu",
+      "title": "Crayon Shin-chan Movie 09: Arashi wo Yobu Mouretsu! Otona Teikoku no Gyakushuu",
+      "titleId": "Crayon Shinchan: The Storm Called: The Adult Empire Strikes Back",
+      "titleEnglish": "Crayon Shin-chan: The Storm Called - The Adult Empire Strikes Back",
+      "altTitle": "Crayon Shin-chan the Movie: The Adult Empire Strikes Back",
+      "titleJapanese": "映画 クレヨンしんちゃん 嵐を呼ぶモーレツ！オトナ帝国の逆襲",
+      "malQuery": "Crayon Shin-chan Movie 09: Arashi wo Yobu Mouretsu! Otona Teikoku no Gyakushuu",
+      "malId": 2450,
+      "malUrl": "https://myanimelist.net/anime/2450",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/1824/94859l.jpg",
+      "rating": 7.96,
+      "status": "Completed",
+      "type": "Movie",
+      "year": 2001,
+      "season": "Spring",
+      "studio": "Shin-Ei Animation",
+      "duration": "1 jam 29 menit",
+      "source": "Manga",
+      "totalEpisodes": 1,
+      "genres": [
+        "Comedy",
+        "Sci-Fi",
+        "Seinen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Para orang dewasa di Kasukabe tiba-tiba bertingkah seperti anak-anak dan meninggalkan kota menuju \"Kekaisaran Orang Dewasa\" yang menjanjikan nostalgia masa lalu. Shinchan dan kawan-kawan berangkat menyelamatkan orang tua mereka.",
+      "playlistId": "PLPanbgyToztZUjAOu0zwrJLh1SKJuYvoc",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZUjAOu0zwrJLh1SKJuYvoc",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Movie",
+          "youtubeId": "XZRnrbeYT2g",
+          "date": "2025-01-04"
+        }
+      ]
+    },
+    {
+      "slug": "crayon-shin-chan-movie-10-arashi-wo-yobu-appare-sengoku-daikassen",
+      "title": "Crayon Shin-chan Movie 10: Arashi wo Yobu Appare! Sengoku Daikassen",
+      "titleId": "Crayon Shinchan: The Battle of the Warring States",
+      "titleEnglish": "Crayon Shin-chan the Movie: The Battle of the Warring States",
+      "altTitle": "Crayon Shin-chan the Movie: The Battle of the Warring States",
+      "titleJapanese": "クレヨンしんちゃん 嵐を呼ぶ アッパレ! 戦国大合戦",
+      "malQuery": "Crayon Shin-chan Movie 10: Arashi wo Yobu Appare! Sengoku Daikassen",
+      "malId": 3744,
+      "malUrl": "https://myanimelist.net/anime/3744",
+      "posterUrl": "https://cdn.myanimelist.net/images/anime/11/22026l.jpg",
+      "rating": 7.58,
+      "status": "Completed",
+      "type": "Movie",
+      "year": 2002,
+      "season": "Spring",
+      "studio": "Shin-Ei Animation",
+      "duration": "1 jam 35 menit",
+      "source": "Manga",
+      "totalEpisodes": 1,
+      "genres": [
+        "Award Winning",
+        "Drama",
+        "Romance",
+        "Sejarah",
+        "Samurai",
+        "Seinen"
+      ],
+      "channel": "Muse Indonesia",
+      "scheduleDay": null,
+      "scheduleTime": null,
+      "synopsis": "Shinchan dan keluarga terlempar ke zaman Sengoku dan terlibat dalam perang antar-klan samurai. Di tengah pertempuran, Shinchan berteman dengan samurai muda dan putri dari klan yang berperang.",
+      "playlistId": "PLPanbgyToztZUjAOu0zwrJLh1SKJuYvoc",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPanbgyToztZUjAOu0zwrJLh1SKJuYvoc",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Movie",
+          "youtubeId": "6B2etJwmobA",
+          "date": "2025-01-11"
+        }
+      ]
     }
-  ],
-  "site": {
-    "baseUrl": "https://example.com",
-    "description": "Katalog anime subtitle Indonesia dengan episode yang diputar langsung dari kanal YouTube resmi Muse Indonesia dan Ani-One Indonesia.",
-    "disclaimer": "Situs ini adalah proyek katalog pribadi dan tidak berafiliasi dengan Kuramanime asli maupun pihak mana pun. Semua episode diputar melalui embed resmi YouTube dari kanal Muse Indonesia / Ani-One Indonesia; kami tidak menyimpan atau mengunggah ulang berkas video apa pun.",
-    "email": "halo@example.com",
-    "name": "Kuramanime",
-    "tagline": "Portal Streaming Anime Subtitle Indonesia"
-  }
+  ]
 }

@@ -16,6 +16,7 @@ const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<
 const slugify = (g) => String(g).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const isMovie = (a) => /^(movie|film)$/i.test(a.type || '');
 const latestEp = (a) => (a.episodes?.length ? Math.max(...a.episodes.map((e) => e.number)) : 0);
+const epCount = (a) => a.episodes?.length || 0; // episode yang benar-benar tersedia di katalog
 const latestDate = (a) => (a.episodes?.length ? a.episodes.map((e) => e.date || '').sort().at(-1) : '');
 const channelShort = (a) => (a.channel || '').replace(' Indonesia', '');
 const detailUrl = (a) => `/anime/${a.slug}/`;
@@ -23,6 +24,24 @@ const epUrl = (a, n) => `/anime/${a.slug}/episode-${n}/`;
 const aliases = (a) => [a.title, a.titleId, a.titleEnglish, a.altTitle, a.titleJapanese].filter(Boolean);
 const searchText = (a) => aliases(a).join(' ').toLowerCase();
 const seasonLabel = (a) => `${a.season} ${a.year}`;
+
+// Ikon inline SVG orisinal (tanpa library/font eksternal): stroke konsisten
+// viewBox 24, currentColor, lebar 2, ujung/sudut membulat; bintang & play filled.
+// Ukuran diatur CSS lewat class .icon dan konteksnya.
+const ICON_PATHS = {
+  menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+  close: '<path d="m6 6 12 12M18 6 6 18"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>',
+  'arrow-up': '<path d="m5 15 7-7 7 7"/>',
+  'arrow-right': '<path d="M4 12h15M13 6l6 6-6 6"/>',
+  'chevron-left': '<path d="m15 5-7 7 7 7"/>',
+  'chevron-right': '<path d="m9 5 7 7-7 7"/>',
+  external: '<path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>',
+  home: '<path d="m4 11 8-7 8 7M6 9.5V20h12V9.5M10 20v-6h4v6"/>',
+  star: '<path fill="currentColor" stroke="none" d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.9l-5.4 2.8 1.1-6.1L3.2 9.4l6.1-.8z"/>',
+  play: '<path fill="currentColor" d="M8 5v14l11-7z"/>',
+};
+const icon = (name) => `<svg class="icon icon-${name}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]}</svg>`;
 
 const ongoing = anime.filter((a) => a.status === 'Ongoing' && !isMovie(a));
 const completed = anime.filter((a) => a.status === 'Completed' && !isMovie(a));
@@ -84,10 +103,10 @@ ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ''}
       <span class="logo-mark" aria-hidden="true">K</span>
       <span class="logo-text">KURA<em>ANIME</em></span>
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">☰</button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">${icon('menu')}</button>
     <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">${nav}</nav>
     <button class="icon-btn" type="button" data-open-search aria-label="Cari anime" title="Cari anime">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      ${icon('search')}
     </button>
   </div>
   <div class="subnav-bar"><div class="wrap subnav">
@@ -96,7 +115,7 @@ ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ''}
 </header>
 
 <div class="search-overlay" data-search-overlay hidden role="dialog" aria-modal="true" aria-label="Pencarian anime">
-  <button class="search-close" type="button" data-close-search aria-label="Tutup pencarian">✕</button>
+  <button class="search-close" type="button" data-close-search aria-label="Tutup pencarian">${icon('close')}</button>
   <form class="search-overlay-form" action="/cari/" method="get" role="search">
     <label class="sr-only" for="overlay-search">Cari anime</label>
     <input id="overlay-search" name="q" type="search" placeholder="Cari anime…" autocomplete="off" data-live-search>
@@ -111,7 +130,7 @@ ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ''}
 
 <footer class="site-footer">
   <button class="to-top" type="button" data-to-top aria-label="Kembali ke atas">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg>
+    ${icon('arrow-up')}
   </button>
   <div class="wrap footer-row">
     <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">K</span><span class="logo-text">KURA<em>ANIME</em></span></a>
@@ -138,18 +157,17 @@ function sidebarHtml() {
   <section class="side-section">
     <div class="section-head"><h2>Episode Terbaru</h2></div>
     <ul class="latest-list">
-      ${latest.map((a) => `<li><a href="${epUrl(a, latestEp(a))}"><img src="${esc(a.posterUrl)}" alt="" loading="lazy" width="44" height="62"><span><strong>${esc(a.title)}</strong><small>Episode ${latestEp(a)} · ${esc(channelShort(a))}${latestDate(a) ? ` · ${esc(latestDate(a))}` : ''}</small></span></a></li>`).join('')}
+      ${latest.map((a) => `<li><a href="${epUrl(a, latestEp(a))}"><img src="${esc(a.posterUrl)}" alt="" loading="lazy" width="45" height="63"><span><strong>${esc(a.title)}</strong><small>Episode ${latestEp(a)} · ${esc(channelShort(a))}${latestDate(a) ? ` · ${esc(latestDate(a))}` : ''}</small></span></a></li>`).join('')}
     </ul>
   </section>`;
 }
 
 // Kartu landscape homepage/sidebar: gambar 16:9 + strip judul putih.
 function landscapeCard(a, badgeMode = 'episode') {
-  const ep = latestEp(a);
   const total = a.totalEpisodes ?? '?';
   const leftBadge = badgeMode === 'score'
-    ? `★ ${a.rating ? a.rating.toFixed(2) : '?'}`
-    : `Ep ${ep} / ${total}${a.status === 'Completed' ? ' · SELESAI' : ''}`;
+    ? `${icon('star')} ${a.rating ? a.rating.toFixed(2) : '?'}`
+    : isMovie(a) ? 'Movie' : `Ep ${epCount(a)} / ${total}${a.status === 'Completed' ? ' · SELESAI' : ''}`;
   return `<article class="lcard">
   <a class="lcard-media" href="${detailUrl(a)}" aria-label="${esc(a.title)}">
     <img src="${esc(a.posterUrl)}" alt="Poster ${esc(a.title)}" loading="lazy" width="480" height="270">
@@ -160,13 +178,13 @@ function landscapeCard(a, badgeMode = 'episode') {
 </article>`;
 }
 
-// Kartu katalog portrait 2:3 dengan pill meta di bawah poster.
+// Kartu katalog portrait 5:7 dengan pill meta di bawah poster.
 function portraitCard(a) {
   return `<article class="pcard" data-card data-title="${esc(searchText(a))}" data-genres="${esc((a.genres || []).join('|'))}" data-status="${esc(a.status)}" data-type="${esc(a.type)}" data-season="${esc(seasonLabel(a))}" data-studio="${esc(a.studio || '')}" data-rating="${a.rating ?? 0}" data-year="${a.year ?? 0}" data-date="${esc(latestDate(a))}" data-name="${esc(a.title.toLowerCase())}">
   <a class="pcard-media" href="${detailUrl(a)}" aria-label="${esc(a.title)}">
-    <img src="${esc(a.posterUrl)}" alt="Poster ${esc(a.title)}" loading="lazy" width="300" height="450">
-    <span class="pill pill-red pill-tl">★ ${a.rating ? a.rating.toFixed(2) : '?'}</span>
-    <span class="pill pill-dark pill-tr">Ep ${latestEp(a)} / ${a.totalEpisodes ?? '?'}</span>
+    <img src="${esc(a.posterUrl)}" alt="Poster ${esc(a.title)}" loading="lazy" width="300" height="420">
+    <span class="pill pill-red pill-tl">${icon('star')} ${a.rating ? a.rating.toFixed(2) : '?'}</span>
+    <span class="pill pill-dark pill-tr">${isMovie(a) ? 'Movie' : `Ep ${epCount(a)} / ${a.totalEpisodes ?? '?'}`}</span>
   </a>
   <div class="pcard-pills"><span>${esc(a.type)}</span><span>${esc(channelShort(a))}</span><span>${a.status === 'Completed' ? 'Selesai' : 'Ongoing'}</span></div>
   <h3 class="pcard-title"><a href="${detailUrl(a)}">${esc(a.title)}</a></h3>
@@ -178,7 +196,7 @@ function homeSection(heading, href, list, emptyText) {
     ? `<div class="lgrid">${list.slice(0, 6).map((a) => landscapeCard(a)).join('')}</div>`
     : `<div class="empty-state"><p>${esc(emptyText)}</p><a class="btn btn-navy" href="/anime/">Jelajahi katalog</a></div>`;
   return `<section class="home-section">
-  <div class="section-head"><h2>${esc(heading)}</h2><a class="see-all" href="${href}">Lihat Semua →</a></div>
+  <div class="section-head"><h2>${esc(heading)}</h2><a class="see-all" href="${href}">Lihat Semua ${icon('arrow-right')}</a></div>
   ${inner}
 </section>`;
 }
@@ -189,7 +207,7 @@ function pageHead(heading, extra = '') {
 
 function breadcrumb(items) {
   return `<nav class="breadcrumb" aria-label="Breadcrumb">
-    <a class="crumb-home" href="/" aria-label="Beranda"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3z"/></svg></a>
+    <a class="crumb-home" href="/" aria-label="Beranda">${icon('home')}</a>
     ${items.map(([label, href]) => href ? `<span aria-hidden="true">/</span><a href="${href}">${esc(label)}</a>` : `<span aria-hidden="true">/</span><span aria-current="page">${esc(label)}</span>`).join('')}
   </nav>`;
 }
@@ -215,11 +233,11 @@ const add = (path, html) => pages.set(path, html);
         <div class="hero-tags">${(a.genres || []).slice(0, 3).map((g) => `<a href="/genre/${slugify(g)}/">${esc(g)}</a>`).join('')}</div>
         <h2>${esc(a.title)}</h2>
         <p>${esc(a.synopsis)}</p>
-        <div class="hero-cta"><a class="btn btn-red" href="${detailUrl(a)}">Lihat Lebih Lanjut</a><a class="btn btn-red btn-chevron" href="${epUrl(a, latestEp(a))}" aria-label="Tonton episode terbaru ${esc(a.title)}">›</a></div>
+        <div class="hero-cta"><a class="btn btn-red" href="${detailUrl(a)}">Lihat Lebih Lanjut</a><a class="btn btn-red btn-chevron" href="${epUrl(a, latestEp(a))}" aria-label="Tonton episode terbaru ${esc(a.title)}">${icon('chevron-right')}</a></div>
       </div>
     </article>`).join('')}
-    <button class="hero-arrow hero-prev" type="button" data-hero-prev aria-label="Slide sebelumnya"><span>‹</span></button>
-    <button class="hero-arrow hero-next" type="button" data-hero-next aria-label="Slide berikutnya"><span>›</span></button>
+    <button class="hero-arrow hero-prev" type="button" data-hero-prev aria-label="Slide sebelumnya">${icon('chevron-left')}</button>
+    <button class="hero-arrow hero-next" type="button" data-hero-next aria-label="Slide berikutnya">${icon('chevron-right')}</button>
     <div class="hero-dots">${featured.map((_, i) => `<button type="button" data-hero-dot="${i}" class="${i === 0 ? 'is-active' : ''}" aria-label="Ke slide ${i + 1}"></button>`).join('')}</div>
   </section>`;
   const body = hero
@@ -249,7 +267,7 @@ const add = (path, html) => pages.set(path, html);
   <p class="result-count" data-result-count role="status"></p>
   <div class="pgrid" data-catalog-grid>${anime.map(portraitCard).join('')}</div>
   <ul class="text-list" data-text-list hidden>
-    ${anime.map((a) => `<li data-text-item data-title="${esc(searchText(a))}" data-genres="${esc((a.genres || []).join('|'))}" data-status="${esc(a.status)}" data-type="${esc(a.type)}" data-season="${esc(seasonLabel(a))}" data-studio="${esc(a.studio || '')}" data-name="${esc(a.title.toLowerCase())}"><a href="${detailUrl(a)}">${esc(a.title)}</a> <span>${a.year} · ${esc(a.type)} · ★ ${a.rating?.toFixed(2) ?? '?'} · ${a.status === 'Completed' ? 'Selesai' : 'Ongoing'}</span></li>`).join('')}
+    ${anime.map((a) => `<li data-text-item data-title="${esc(searchText(a))}" data-genres="${esc((a.genres || []).join('|'))}" data-status="${esc(a.status)}" data-type="${esc(a.type)}" data-season="${esc(seasonLabel(a))}" data-studio="${esc(a.studio || '')}" data-name="${esc(a.title.toLowerCase())}"><a href="${detailUrl(a)}">${esc(a.title)}</a> <span>${a.year} · ${esc(a.type)} · ${icon('star')} ${a.rating?.toFixed(2) ?? '?'} · ${a.status === 'Completed' ? 'Selesai' : 'Ongoing'}</span></li>`).join('')}
   </ul>
   <div class="empty-state" data-no-results hidden><p>Tidak ada anime yang cocok dengan filter.</p></div>`;
   add('/anime/', layout({ title: 'Daftar Anime', path: '/anime/', body }));
@@ -312,7 +330,7 @@ for (const a of anime) {
   const meta = [
     ['Tipe', a.type], ['Status', a.status === 'Completed' ? 'Selesai Tayang' : 'Sedang Tayang'],
     ['Musim / Tahun', seasonLabel(a)], ['Studio', a.studio], ['Durasi', a.duration],
-    ['Jumlah Episode', a.totalEpisodes ?? 'Belum diketahui'], ['Sumber', a.source],
+    ['Jumlah Episode', a.totalEpisodes ?? 'Belum diketahui'], ['Episode Tersedia', epCount(a)], ['Sumber', a.source],
     ['Kanal Resmi', a.channel], ['Skor MyAnimeList', a.rating ? a.rating.toFixed(2) : '?'],
     ...(a.scheduleDay ? [['Jadwal', `${a.scheduleDay} ${a.scheduleTime || ''} WIB`]] : []),
     ...(a.titleJapanese ? [['Judul Jepang', a.titleJapanese]] : []),
@@ -325,8 +343,8 @@ for (const a of anime) {
   const detailBody = `${breadcrumb([['Daftar Anime', '/anime/'], [a.title]])}
   <article class="detail">
     <div class="detail-poster">
-      <img src="${esc(a.posterUrl)}" alt="Poster ${esc(a.title)}" width="300" height="450">
-      <span class="pill pill-red pill-tl">★ ${a.rating ? a.rating.toFixed(2) : '?'}</span>
+      <img src="${esc(a.posterUrl)}" alt="Poster ${esc(a.title)}" width="300" height="420">
+      <span class="pill pill-red pill-tl">${icon('star')} ${a.rating ? a.rating.toFixed(2) : '?'}</span>
       <span class="pill pill-dark pill-tr">${esc(channelShort(a))}</span>
     </div>
     <div class="detail-main">
@@ -335,9 +353,10 @@ for (const a of anime) {
       <p class="synopsis">${esc(a.synopsis)}</p>
       <dl class="meta-grid">${meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
       <div class="detail-actions">
-        ${eps.length ? `<a class="btn btn-red" href="${epUrl(a, eps[0].number)}">▶ Tonton Episode ${eps[0].number}</a>` : ''}
+        ${eps.length ? `<a class="btn btn-red" href="${epUrl(a, eps[0].number)}">${icon('play')} Tonton Episode ${eps[0].number}</a>` : ''}
         <button class="btn btn-navy" type="button" data-toggle-episodes aria-expanded="false" aria-controls="episode-panel">Daftar Episode</button>
-        ${a.malUrl ? `<a class="btn btn-ghost" href="${esc(a.malUrl)}" rel="noopener" target="_blank">MyAnimeList ↗</a>` : ''}
+        ${a.malUrl ? `<a class="btn btn-ghost" href="${esc(a.malUrl)}" rel="noopener" target="_blank">MyAnimeList ${icon('external')}</a>` : ''}
+        ${a.playlistUrl ? `<a class="btn btn-ghost" href="${esc(a.playlistUrl)}" rel="noopener" target="_blank">Playlist Resmi ${icon('external')}</a>` : ''}
       </div>
       <div class="episode-panel" id="episode-panel" hidden>
         <h2>Daftar Episode</h2>
@@ -362,16 +381,18 @@ for (const a of anime) {
       <div class="source-picker" role="group" aria-label="Pilih sumber video">
         <span>Sumber:</span>
         <button type="button" class="source-btn is-active" aria-pressed="true">YouTube · ${esc(a.channel)}</button>
-        <a class="source-btn" href="https://www.youtube.com/watch?v=${esc(e.youtubeId)}" rel="noopener" target="_blank">Buka di YouTube ↗</a>
+        <a class="source-btn" href="https://www.youtube.com/watch?v=${esc(e.youtubeId)}" rel="noopener" target="_blank">Buka di YouTube ${icon('external')}</a>
       </div>
-      <div class="player">
+      ${e.embeddable === false
+        ? `<div class="player player-disabled"><p>Embed untuk episode ini dimatikan oleh kanal resminya.</p><a class="btn btn-red" href="https://www.youtube.com/watch?v=${esc(e.youtubeId)}" rel="noopener" target="_blank">Tonton di YouTube ${esc(a.channel)} ${icon('external')}</a></div>`
+        : `<div class="player">
         <iframe src="https://www.youtube-nocookie.com/embed/${esc(e.youtubeId)}?rel=0" title="${esc(a.title)} Episode ${e.number} — ${esc(a.channel)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      </div>
+      </div>`}
       <p class="player-note">Video diputar langsung dari kanal YouTube resmi ${esc(a.channel)}. Ketersediaan mengikuti wilayah &amp; kebijakan kanal tersebut.</p>
       <nav class="watch-nav" aria-label="Navigasi episode">
-        ${prev ? `<a class="btn btn-navy" href="${epUrl(a, prev.number)}">‹ Episode ${prev.number}</a>` : '<span class="btn btn-navy is-disabled" aria-disabled="true">‹ Episode Sebelumnya</span>'}
+        ${prev ? `<a class="btn btn-navy" href="${epUrl(a, prev.number)}">${icon('chevron-left')} Episode ${prev.number}</a>` : '<span class="btn btn-navy is-disabled" aria-disabled="true">' + icon('chevron-left') + ' Episode Sebelumnya</span>'}
         <a class="btn btn-red" href="${detailUrl(a)}">Rincian Anime</a>
-        ${next ? `<a class="btn btn-navy" href="${epUrl(a, next.number)}">Episode ${next.number} ›</a>` : '<span class="btn btn-navy is-disabled" aria-disabled="true">Episode Berikutnya ›</span>'}
+        ${next ? `<a class="btn btn-navy" href="${epUrl(a, next.number)}">Episode ${next.number} ${icon('chevron-right')}</a>` : '<span class="btn btn-navy is-disabled" aria-disabled="true">Episode Berikutnya ' + icon('chevron-right') + '</span>'}
       </nav>
     </section>`;
     add(epUrl(a, e.number), layout({ title: `${a.title} Episode ${e.number}`, description: `Nonton ${a.title} episode ${e.number} subtitle Indonesia via embed YouTube resmi ${a.channel}.`, path: epUrl(a, e.number), body, ogImage: a.posterUrl }).replace(/<aside class="sidebar">[\s\S]*?<\/aside>/, `<aside class="sidebar">${sideOther}</aside>`));
